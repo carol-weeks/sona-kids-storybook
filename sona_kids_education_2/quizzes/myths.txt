@@ -1,0 +1,92 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Quiz questions for the Greek myths. Written for this app.
+# A line: question | the right answer | wrong answer | wrong answer | wrong answer
+
+# myth-the-gorgons-head
+Which hero sets out to bring back the head of Medusa? | Perseus | Theseus | Hercules | Jason
+What does Medusa have instead of hair? | Snakes | Feathers | Flames | Seaweed
+What happens to anyone who looks at Medusa's face? | They turn to stone | They fall asleep | They turn into a bird | They forget their name
+Who helps Perseus and gives him winged slippers? | Quicksilver | King Polydectes | Atlas | Medusa's sisters
+
+# myth-the-golden-touch
+Which king wishes that everything he touches will turn to gold? | King Midas | King Minos | King Pelias | King Aegeus
+What is the name of the king's little daughter? | Marygold | Proserpina | Pandora | Ariadne
+Why does the golden touch make the king sad? | His food and his daughter turn to gold | He loses all his gold | Nobody will visit him | His gold turns to sand
+How is the golden touch taken away? | He bathes in the river and sprinkles its water | He breaks a magic ring | He sleeps for a hundred years | He gives away his castle
+
+# myth-the-paradise-of-children
+What are the names of the two children in this myth? | Pandora and Epimetheus | Ceres and Proserpina | Baucis and Philemon | Cadmus and Europa
+What does Pandora open, though she was told not to? | A box | A door | A jar of honey | A cage
+What flies out when it is opened? | The Troubles | Butterflies | Golden birds | Stars
+What small, bright thing is left to comfort them? | Hope | A golden key | Love | A firefly
+
+# myth-the-three-golden-apples
+Which very strong hero looks for the three golden apples? | Hercules | Perseus | Jason | Ulysses
+Who holds up the sky on his shoulders? | Atlas | Hercules | Antaeus | Talus
+How does Hercules get the apples? | Atlas fetches them while Hercules holds up the sky | He fights a dragon alone | He buys them at a market | He climbs a magic beanstalk
+Who changes shape again and again when Hercules holds him? | The Old Man of the Sea | Medusa | The Chimaera | Quicksilver
+
+# myth-the-miraculous-pitcher
+What are the names of the kind old couple? | Philemon and Baucis | Pandora and Epimetheus | Cadmus and Harmonia | Midas and Marygold
+How do the other villagers treat the two strangers? | They are rude and set their dogs on them | They give them a feast | They ask them to stay forever | They ignore them politely
+What is magic about the old couple's pitcher? | It never runs out of milk | It turns into gold | It can talk | It makes rain fall
+What happens to the old couple at the end of their lives? | They become two trees side by side | They fly away as birds | They turn into stars | They become young again
+
+# myth-the-chimaera
+Who is the young hero who fights the Chimaera? | Bellerophon | Perseus | Theseus | Hercules
+What is the name of the winged horse? | Pegasus | Bucephalus | Falada | Black Beauty
+What helps Bellerophon catch the winged horse? | A golden bridle | A bag of oats | A magic song | A net of silver
+What does the Chimaera breathe out? | Fire | Ice | Poison gas | Smoke rings
+
+# myth-the-minotaur
+What does young Theseus find under a heavy rock? | His father's sword and sandals | A golden fleece | A magic box | A map of Athens
+What is the Minotaur? | A monster with a bull's head and a man's body | A giant snake | A three-headed dog | A man made of brass
+Who gives Theseus a silken string to find his way out of the labyrinth? | Ariadne | Medea | Proserpina | Aethra
+Who is Talus? | A giant man of brass who guards the island | The king of Athens | The captain of the ship | Theseus's teacher
+
+# myth-the-pygmies
+Who are the Pygmies in this myth? | Very tiny people | Giants | Talking birds | Sea monsters
+Which birds are the Pygmies' enemies? | Cranes | Eagles | Owls | Crows
+What makes the giant Antaeus stronger? | Touching the earth | Drinking sea water | Eating apples | Hearing music
+How does Hercules beat Antaeus? | He holds him up off the ground | He blinds him | He tricks him into a cave | He sings him to sleep
+
+# myth-the-dragons-teeth
+Whom are Cadmus and his brothers searching for? | Their sister Europa | Their lost dog | A golden fleece | The king of Thebes
+What carried Europa away? | A white bull | A winged horse | A great eagle | A ship
+What grows when Cadmus plants the dragon's teeth? | Armed men | Giant trees | Golden flowers | Little dragons
+What does Cadmus follow to find the place for his city? | A cow | A star | A river | A bird
+
+# myth-circes-palace
+Which king and his men come to Circe's island? | Ulysses | Cadmus | Midas | Minos
+What does Circe turn Ulysses's men into? | Pigs | Frogs | Stone | Birds
+What does Quicksilver give Ulysses to keep him safe from the magic? | A flower | A shield | A sword | A ring
+Which of Ulysses's men does not drink, and runs back to warn him? | Eurylochus | Jason | Perseus | Picus
+
+# myth-the-pomegranate-seeds
+Who is Proserpina's mother? | Ceres | Juno | Medea | Pandora
+Who takes Proserpina away to his kingdom under the ground? | King Pluto | King Minos | King Midas | Quicksilver
+What happens to the earth while Ceres is searching and sad? | Nothing grows | It floods | It gets very hot | It shakes
+How many pomegranate seeds does Proserpina eat? | Six | One | Twelve | None
+What does this myth explain? | Why we have seasons, winter and summer | Why the sea is salty | Why owls hunt at night | Why the sun rises
+
+# myth-the-golden-fleece
+What is Jason wearing on only one foot when he comes to King Pelias? | A sandal | A boot | A golden shoe | A slipper of glass
+What is the name of Jason's ship? | The Argo | The Hind | The Jolly Roger | The Golden Ram
+What is special about the figure-head made from an oak branch? | It can talk | It glows at night | It turns to gold | It flies
+Who uses magic to help Jason win the Golden Fleece? | Medea | Ariadne | Circe | Proserpina
+What guards the Golden Fleece? | A dragon | A giant | A three-headed dog | A lion
+
+# myth-perseus
+Who is Perseus's mother? | Danae | Andromeda | Athene | Medusa
+Who gives Perseus a shining shield, so he can see Medusa without looking at her? | Athené | Hermes | Polydectes | Cepheus
+Whom does Perseus save from a sea monster? | Andromeda | Ariadne | Medea | Europa
+
+# myth-the-argonauts
+Who teaches the young heroes, and is half man and half horse? | Cheiron the Centaur | Atlas | Talus | Aeetes
+What are Jason and the heroes sailing to find? | The Golden Fleece | The golden apples | Medusa's head | A lost city
+What is the name of their ship? | The Argo | The Pelion | The Dove | The Swan
+
+# myth-theseus
+What does Theseus lift to find his father's sword? | A great stone | A tree trunk | A golden gate | An anchor
+Whom does Theseus fight in the labyrinth? | The Minotaur | Medusa | The Chimaera | A dragon
+Who helps Theseus find his way out of the labyrinth? | Ariadne | Medea | Athene | Aethra

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="An open book with a star">
+<rect width="128" height="128" rx="24" fill="#1b4f9c"/>
+<path d="M14 36 Q40 28 62 38 V104 Q40 94 14 102 Z" fill="#fff"/>
+<path d="M114 36 Q88 28 66 38 V104 Q88 94 114 102 Z" fill="#fff"/>
+<path d="M22 50 Q38 46 54 52 M22 62 Q38 58 54 64 M22 74 Q38 70 54 76 M74 52 Q90 46 106 50 M74 64 Q90 58 106 62 M74 76 Q90 70 106 74" stroke="#1b4f9c" stroke-width="3" fill="none"/>
+<polygon points="64,6 70,20 85,20 73,29 78,43 64,34 50,43 55,29 43,20 58,20" fill="#ffd23f"/>
+</svg>

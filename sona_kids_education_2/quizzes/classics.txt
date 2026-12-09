@@ -1,0 +1,179 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Quiz questions for the classic books in the library. Written for this app.
+# A line: question | the right answer | wrong answer | wrong answer | wrong answer
+
+# a-little-princess
+Who brings Sara Crewe to Miss Minchin's school in London? | Her father, Captain Crewe | Her uncle | Her grandmother | A sea captain she just met
+What does Sara love to do for the other girls? | Tell stories | Sing songs | Bake cakes | Paint pictures
+What is the name of Sara's doll? | Emily | Lottie | Becky | Ermengarde
+What happens to Sara after her father dies? | She becomes poor and must work as a servant | She goes home to India | She runs away to sea | She becomes the head of the school
+Who is Becky? | The young servant girl who becomes Sara's friend | Miss Minchin's sister | Sara's cousin | A rich lady next door
+What does Sara call the rat that visits her attic room? | Melchisedec | Emily | Ram Dass | Captain
+
+# the-adventures-of-tom-sawyer
+Who does Tom Sawyer live with? | His Aunt Polly | His grandfather | His older brother | Judge Thatcher
+What chore does Tom trick his friends into doing for him? | Whitewashing the fence | Washing the dishes | Chopping wood | Feeding the pigs
+Who do Tom and Huck see commit a crime in the graveyard at night? | Injun Joe | Muff Potter | Sid | The schoolmaster
+Where do Tom and Becky Thatcher get lost? | In a cave | In a forest | On a river island | In a big city
+What do Tom and Huck find at the end of the book? | A treasure of gold | A lost dog | A pirate ship | A secret map of the river
+
+# adventures-of-huckleberry-finn
+Who tells the story in this book? | Huckleberry Finn | Tom Sawyer | Jim | Aunt Sally
+Who travels down the river with Huck? | Jim, who is escaping from slavery | Becky Thatcher | Huck's father | The Widow Douglas
+How do Huck and Jim travel down the Mississippi River? | On a raft | On a steamboat | In a canoe | On horseback
+What does Huck do to escape from his father's cabin? | He makes it look as if he was killed | He climbs out of the chimney | He hides in a barrel | He swims away at night in plain sight
+Who calls themselves "the king" and "the duke"? | Two tricksters who join the raft | Two of Huck's cousins | Two runaway horses | Two judges in town
+
+# the-secret-garden
+Where does Mary Lennox live at the start of the book? | India | Scotland | America | France
+Who gives Mary the key, or helps her find the door, to the secret garden? | A robin | A cat | A gardener's dog | A crow
+Who is Colin? | Mary's cousin, who thinks he is too ill to walk | The gardener | Mary's brother | A boy from the village who tames animals
+Who is the boy who can talk to animals and helps with the garden? | Dickon | Colin | Ben | Archie
+What happens to Colin by the end of the book? | He becomes strong and can walk and run | He moves to India | He goes away to school | He stays ill in bed
+
+# little-lord-fauntleroy
+Where does Cedric live at the start of the book? | New York, in America | London | Paris | A castle in England
+What does Cedric learn about himself? | He will be an earl one day | He is a famous singer | He is a lost prince of France | He has a twin brother
+Who is the Earl of Dorincourt? | Cedric's grandfather | Cedric's teacher | Cedric's uncle | A neighbour in New York
+What does Cedric call his mother? | Dearest | Mamma Dear | Mother Mine | Sweetheart
+How does Cedric change his grandfather? | His kindness makes the old man kinder | He teaches him to play baseball | He makes him move to America | He makes him give up his castle
+
+# alices-adventures-in-wonderland
+What does Alice follow down the hole? | A White Rabbit | A Cheshire Cat | A Mock Turtle | A Dormouse
+What happens when Alice drinks from the bottle marked "DRINK ME"? | She gets much smaller | She grows wings | She falls asleep | She turns into a rabbit
+Which cat can disappear until only its grin is left? | The Cheshire Cat | Dinah | The Duchess's cook | The March Hare
+Who has a tea party with the Hatter and the Dormouse? | The March Hare | The Queen of Hearts | The Caterpillar | Bill the Lizard
+What does the Queen of Hearts like to shout? | Off with their heads! | Let them eat cake! | Bring me the tarts! | Time for tea!
+
+# through-the-looking-glass
+How does Alice get into the Looking-Glass world? | She climbs through the mirror over the fireplace | She falls down a well | She opens a magic door in a tree | She follows a rabbit
+The Looking-Glass country is laid out like a giant board for which game? | Chess | Checkers | Cards | Snakes and ladders
+Who are the two fat little men who are twins? | Tweedledum and Tweedledee | Humpty and Dumpty | The Lion and the Unicorn | The Walrus and the Carpenter
+Who sits on a wall and argues about what words mean? | Humpty Dumpty | The White Knight | The Red Queen | The Gnat
+What does Alice become when she reaches the eighth square? | A queen | A knight | A bird | A grown-up
+
+# the-wonderful-wizard-of-oz
+Where does Dorothy live at the start of the book? | Kansas | New York | Oz | Texas
+What carries Dorothy's house to the Land of Oz? | A cyclone | A flood | A hot air balloon | A magic carpet
+What does the Scarecrow want from the Wizard? | Brains | A heart | Courage | A way home
+What is the name of Dorothy's little dog? | Toto | Rex | Spot | Buster
+In this book, what color are the magic shoes Dorothy wears? | Silver | Ruby red | Gold | Green
+
+# peter-pan
+Who is the boy who never grows up? | Peter Pan | Captain Hook | John Darling | Smee
+What is the name of the fairy who is Peter's friend? | Tinker Bell | Tiger Lily | Wendy | Nana
+What kind of animal is Nana, the children's nurse? | A dog | A cat | A bear | A crocodile
+What swallowed Captain Hook's hand, and also a clock? | A crocodile | A shark | A whale | A pirate's dog
+Where does Peter take Wendy and her brothers? | The Neverland | Wonderland | The Land of Oz | The North Pole
+
+# the-wind-in-the-willows
+Who is spring-cleaning at the start of the book, and then leaves his home? | The Mole | The Toad | The Badger | The Rat
+Who loves boats and lives by the river? | The Water Rat | The Badger | The Otter | The Toad
+Who is rich, boastful, and crazy about motor-cars? | Mr. Toad | Mr. Badger | The Mole | The Rat
+How does Toad escape from prison? | Dressed as a washerwoman | Inside a barrel | By digging a tunnel | By flying a balloon
+Who takes over Toad Hall while Toad is away? | Weasels and stoats | Rabbits | The police | Otters
+
+# black-beauty
+Who tells the story in this book? | Black Beauty, a horse | A boy named Joe | A coachman | Ginger
+What is the name of the chestnut mare who becomes Beauty's friend? | Ginger | Merrylegs | Duchess | Molly
+What is the "bearing rein" that hurts the horses? | A strap that holds their heads up high | A heavy saddle | A kind of horseshoe | A whip
+Which kind of work does Beauty do in London with Jerry Barker? | He pulls a cab | He pulls a fire engine | He races | He plows fields
+What lesson does the book teach? | To be kind to horses and other animals | To win every race | To live in the city | Horses do not have feelings
+
+# heidi
+Who does Heidi go to live with in the mountains? | Her grandfather, the Alm-Uncle | Her aunt Dete | Clara's father | Peter's mother
+What is the name of the goat-herd boy who becomes Heidi's friend? | Peter | Sebastian | Johann | Hans
+Where is Heidi taken to be a companion for Clara? | Frankfurt | Paris | Vienna | London
+What makes Heidi sick in the city? | She is homesick for the mountains | She eats too many rolls | She falls from a window | She catches a cold in the rain
+What happens to Clara when she visits the mountains? | She learns to walk | She becomes a goat-herd | She gets lost in the snow | She goes home sad
+
+# the-jungle-book
+Who raises Mowgli as a baby? | Wolves | Bears | Monkeys | Elephants
+Which bear teaches Mowgli the Law of the Jungle? | Baloo | Bagheera | Kaa | Akela
+What kind of animal is Bagheera? | A black panther | A tiger | A python | A jackal
+Who is the tiger who wants to kill Mowgli? | Shere Khan | Tabaqui | Hathi | Rikki-Tikki-Tavi
+What kind of animal is Rikki-Tikki-Tavi, who fights the cobras? | A mongoose | A squirrel | A ferret | A cat
+
+# just-so-stories
+In "How the Camel Got His Hump", what does the Camel keep saying? | Humph! | No, thank you! | I'm too busy! | Bother!
+In "The Elephant's Child", how did the elephant get his long trunk? | A Crocodile pulled on his short nose | He stretched it to reach high leaves | A magician gave it to him | He was born with it
+In "How the Leopard Got His Spots", who gives the Leopard his spots? | The Ethiopian, with his fingers | The Sun | A painter | The rain
+Whom does the storyteller call "O my Best Beloved"? | The child listening to the stories | The Camel | The Whale | The King
+In "The Cat that Walked by Himself", what does the Cat always say? | I am the Cat who walks by himself, and all places are alike to me | I want my supper | Let me in, let me in | The house belongs to me
+
+# the-adventures-of-pinocchio
+What is Pinocchio made from? | A piece of wood | Clay | Cloth and buttons | Metal
+Who carves Pinocchio? | Geppetto | Mastro Cherry | The Fox | The Fairy
+What happens to Pinocchio's nose when he tells a lie? | It grows longer | It turns red | It falls off | It starts to sneeze
+Who tricks Pinocchio and tries to steal his gold coins? | The Fox and the Cat | The Cricket and the Snail | The Fairy and the Dog | Lamp-Wick and Geppetto
+What does Pinocchio become at the end of the book? | A real boy | A donkey forever | A puppet in a show | A wooden king
+
+# treasure-island
+Who tells most of this story? | Jim Hawkins | Long John Silver | Captain Smollett | Ben Gunn
+Where does Jim live at the start? | At the Admiral Benbow inn | On a ship | On the island | In London
+What does Jim find in the old captain's sea-chest? | A map of the treasure island | A bag of diamonds | A parrot | A letter from the King
+What is the name of the ship's cook who has one leg and a parrot? | Long John Silver | Billy Bones | Black Dog | Israel Hands
+Who has been left alone on the island for three years? | Ben Gunn | Squire Trelawney | Dr. Livesey | Blind Pew
+
+# anne-of-green-gables
+Marilla and Matthew Cuthbert ask for an orphan. What did they want? | A boy to help on the farm | A girl to help in the house | A baby | Twins
+What color is Anne's hair? | Red | Black | Blonde | Brown
+Who becomes Anne's best friend, her "bosom friend"? | Diana Barry | Josie Pye | Rachel Lynde | Ruby Gillis
+Whom does Anne break a slate over when he calls her "Carrots"? | Gilbert Blythe | Matthew | Mr. Phillips | Charlie Sloane
+What does Anne decide to do at the end, so she can help Marilla? | Stay home and teach nearby | Go to college far away | Sell Green Gables | Move to the city
+
+# pollyanna
+What is "the glad game" that Pollyanna plays? | Finding something to be glad about in everything | A card game | A race in the garden | A game of hide and seek
+Who taught Pollyanna the glad game? | Her father | Her Aunt Polly | Nancy | John Pendleton
+Why did Pollyanna's father start the game? | She got crutches instead of a doll in a missionary barrel | She lost her kitten | She broke her leg | It rained on her birthday
+What happens to Pollyanna that makes it hard for her to be glad? | She is hit by a car and cannot walk | She is sent away to school | Her aunt moves away | She loses her voice
+Who does Pollyanna live with after her father dies? | Her Aunt Polly | Her grandmother | Mrs. Snow | The Ladies' Aid
+
+# rebecca-of-sunnybrook-farm
+Whom does Rebecca go to live with? | Her two aunts, Miranda and Jane | Her grandfather | A family in Boston | Her older sister
+What is the name of Rebecca's home farm? | Sunnybrook Farm | Green Gables | Riverboro Farm | Brick House Farm
+Who is the kind man Rebecca calls "Mr. Aladdin"? | Adam Ladd | Mr. Cobb | Uncle Jerry | Mr. Simpson
+Which aunt is strict and hard to please? | Aunt Miranda | Aunt Jane | Aunt Hannah | Aunt Polly
+What does Rebecca love to do? | Write poems and use big words | Ride horses | Sew quilts | Bake bread
+
+# the-story-of-doctor-dolittle
+Who teaches Doctor Dolittle to talk to animals? | Polynesia the parrot | Jip the dog | Dab-Dab the duck | Gub-Gub the pig
+Why does Doctor Dolittle sail to Africa? | To cure the monkeys of a sickness | To find gold | To visit the King of England | To catch a lion for a zoo
+What is special about the pushmi-pullyu? | It has a head at each end | It can fly | It can talk to people | It has six legs
+Why did Doctor Dolittle lose his human patients? | His house was full of animals | He moved to the sea | He stopped being a doctor | He gave wrong medicine
+Who keeps house for the Doctor and is a duck? | Dab-Dab | Polynesia | Too-Too | Chee-Chee
+
+# the-railway-children
+Why do the children and their mother move to a cottage near the railway? | Their father has been taken away | They won a prize | Their house burned down | Their mother got a job on the trains
+How do the children stop a train from crashing into a landslide? | They wave red petticoats as flags | They ring a bell | They block the track with a cart | They shout to the driver
+What do the children do every day to the 9:15 train? | Wave to an old gentleman on it | Race it | Count its carriages | Sell it apples
+Who is the porter at the station that the children become friends with? | Perks | Jim | Mr. Szezcpansky | The old gentleman
+What happens at the very end of the book? | Their father comes home | They move back to London | They get a pony | The railway closes
+
+# five-children-and-it
+What is "It" that the children find in a gravel pit? | A Psammead, or sand-fairy | A dragon | A talking rabbit | A magic lamp
+How long do the Psammead's wishes last? | Until sunset | For one week | Forever | Only one minute
+What does the Psammead not like? | Getting wet | Sunshine | Children | Sand
+What is the name of the baby brother in the family? | The Lamb | Robert | Cyril | Anthea
+When the children wish to be "beautiful as the day", what goes wrong? | Nobody recognises them, not even the servants | They turn into flowers | They fall asleep | They become very small
+
+# the-velveteen-rabbit
+When does the Boy get the Velveteen Rabbit? | On Christmas morning, in his stocking | On his birthday | At the seaside | In the garden
+Who tells the Rabbit what it means to be "Real"? | The Skin Horse | The Boy's Nana | A wild rabbit | The Fairy
+According to the Skin Horse, how does a toy become Real? | A child loves it for a long, long time | It is made of real fur | It runs away from the nursery | It wishes very hard on a star
+Why must the Rabbit be thrown away? | The Boy was sick with scarlet fever | The Rabbit got muddy | The Boy got a new toy | The Rabbit was too old to play with
+Who turns the Rabbit into a real rabbit? | The nursery magic Fairy | The Skin Horse | The doctor | The Boy
+
+# the-tale-of-peter-rabbit
+What are the names of Peter's sisters? | Flopsy, Mopsy, and Cotton-tail | Daisy, Rosie, and Lily | Benjamin, Bunny, and Tail | Pip, Pop, and Mop
+Whose garden does Peter go into? | Mr. McGregor's | Mrs. Rabbit's | Benjamin Bunny's | The farmer's wife's
+What does Peter lose in the garden? | His shoes and his blue jacket | His hat and his scarf | His basket | His carrot
+What did Mrs. McGregor do to Peter's father? | Put him in a pie | Gave him a carrot | Chased him into the woods | Taught him to dig
+What does Peter's mother give him when he gets home and feels sick? | Camomile tea | Bread and milk | Blackberries | A carrot soup
+
+# the-tale-of-benjamin-bunny
+Who is Benjamin Bunny? | Peter Rabbit's cousin | Peter Rabbit's father | A farmer | A cat
+Why do Benjamin and Peter go back to Mr. McGregor's garden? | To get Peter's clothes back | To find a lost brother | To pick flowers for Mother | To hide from a fox
+What do the two rabbits put onions into? | A pocket-handkerchief | A basket | A hat | A wheelbarrow
+What animal traps the rabbits under a basket? | A cat | A dog | A fox | An owl
+Who comes to rescue them and is cross with them? | Old Mr. Benjamin Bunny, Benjamin's father | Mr. McGregor | Peter's mother | Squirrel Nutkin

@@ -1,0 +1,492 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Quizzes for books that are not in the app. Read them from a library,
+# Bookshare, or a talking book service, then answer. Written for this app.
+# A line: question | the right answer | wrong answer | wrong answer | wrong answer
+
+# seuss-cat-in-the-hat
+Why are the two children stuck inside the house? | It is cold and wet and raining | They are sick | They are being punished | It is night time
+Who tells the children the Cat should not be there? | The fish | Their mother | Thing One | The dog
+What comes out of the big red box? | Thing One and Thing Two | A cake | A rake | A kite
+How does the house get clean before Mother comes home? | The Cat cleans it with a machine | The children clean it | The fish cleans it | It stays messy
+
+# seuss-cat-in-the-hat-comes-back
+What are the children doing outside when the Cat comes back? | Shoveling snow | Building a snowman | Skating | Sledding
+Where does the Cat eat cake and leave a pink ring? | In the bathtub | In the kitchen | On the bed | On the roof
+Who comes out of the Cat's hat to help? | Little cats named with letters, A to Z | Thing One and Thing Two | A fish | A bird
+What finally cleans up all the pink? | Voom | A broom | The rain | Hot water
+
+# seuss-green-eggs-and-ham
+Who keeps asking his friend to try green eggs and ham? | Sam-I-am | The Cat in the Hat | The Grinch | Horton
+Which of these places is the food offered in? | On a train | On the moon | In a castle | At school
+What happens at the end, when the friend finally tries them? | He likes them | He gets sick | He throws them away | He falls asleep
+
+# seuss-one-fish-two-fish
+Which colors of fish are in the title? | Red and blue | Green and yellow | Pink and purple | Black and white
+What is this book mostly made of? | Short silly rhymes about odd creatures | One long adventure | A true story about fishing | A book of facts about fish
+Why is Ned unhappy with his little bed? | His feet stick out | It is wet | It squeaks | It is too high
+
+# seuss-hop-on-pop
+Who do the children hop on in the title? | Pop, their father | A frog | A ball | Mom
+What does the father ask them to do? | Stop hopping on him | Hop higher | Go to bed | Clean up
+Who is this book made for? | Children just learning to read | Grown-ups | Babies who cannot hear | People learning French
+
+# seuss-fox-in-socks
+What is special about this book? | It is full of tongue twisters | It has no words | It is a scary story | It is about real foxes
+Who is the fox's friend who gets tired of all the twisters? | Mr. Knox | Mr. Brown | Sam-I-am | Horton
+What kind of insects fight with paddles in a bottle? | Tweetle Beetles | Ants | Bees | Ladybugs
+
+# seuss-grinch
+Where does the Grinch live? | In a cave on a mountain above Who-ville | In a tree house | In a castle | Under a bridge
+What is wrong with the Grinch's heart? | It is two sizes too small | It is made of stone | It beats too fast | It is broken
+Who is the Grinch's dog, who pulls the sleigh? | Max | Spot | Rex | Buddy
+What happens to the Grinch's heart at the end? | It grows three sizes | It stops | It shrinks more | It turns to gold
+
+# seuss-horton-hears-a-who
+Where do the Whos live? | On a tiny speck of dust | On the moon | In a big tree | Under the sea
+What does Horton put the speck on, to keep it safe? | A clover | A leaf | A rock | His hat
+Who finally makes the Whos loud enough to be heard? | A very small Who who shouts | Horton | The kangaroo | A giant drum
+What does Horton believe? | Every person matters, no matter how small | Only big animals are important | Nobody can hear tiny things | Jungles are dangerous
+
+# seuss-horton-hatches-the-egg
+Who asks Horton to sit on her egg? | Mayzie, a lazy bird | Sally | A hen | The kangaroo
+Why does Horton stay on the egg through storms and danger? | He made a promise | He is stuck | He likes the tree | He is too tired to move
+What hatches from the egg? | A baby elephant-bird with wings | A plain bird | A turtle | A fish
+
+# seuss-the-lorax
+What kind of trees does the Once-ler cut down? | Truffula trees | Apple trees | Pine trees | Palm trees
+What does the Once-ler make from the trees? | Thneeds | Hats | Houses | Boats
+Who does the Lorax speak for? | The trees | The fish | The children | The king
+What does the Once-ler give the boy at the end? | The last Truffula seed | A Thneed | A map | A golden coin
+
+# seuss-oh-the-places
+What is this book mostly about? | Growing up and facing the world bravely | Learning to count | A trip to the zoo | A day at the beach
+What is the place where people just wait and wait? | The Waiting Place | The Lonely Street | The Grand Hall | The Gold Mountain
+Why do many people give this book as a present? | For graduations and new beginnings | For Halloween | For birthdays of babies only | For Mother's Day only
+
+# seuss-yertle-the-turtle
+Why does Yertle stack the other turtles up? | So he can sit higher and rule more | To build a bridge | To cross the pond | To play a game
+What is the name of the turtle at the very bottom? | Mack | Max | Mike | Ned
+What happens to Yertle at the end? | He falls into the mud | He reaches the moon | He becomes a bird | He gets a crown of gold
+
+# seuss-the-sneetches
+What do some Sneetches have on their bellies? | Stars | Stripes | Spots | Hearts
+Who comes with machines to put stars on and take them off? | Sylvester McMonkey McBean | The Grinch | The Once-ler | Mr. Knox
+What do the Sneetches learn at the end? | No kind of Sneetch is better than another | Stars are the best | Plain bellies are the best | Money is everything
+
+# seuss-abc
+What does this book teach? | The letters of the alphabet | Numbers | Colors | Shapes
+What strange creature is at the letter Z? | A Zizzer-Zazzer-Zuzz | A Zebra | A Zoo-Zoo | A Zook
+How does the book go through the letters? | From A to Z, with silly words for each | Backward from Z to A | Only vowels | Only capital letters
+
+# seuss-mulberry-street
+What is the boy's name? | Marco | Gerald | Sam | Morris
+What does the boy really see on Mulberry Street? | Just a horse and wagon | A parade | An elephant | A brass band
+Why is this book special? | It was Dr. Seuss's first children's book | It has no pictures | It was his last book | It is about Christmas
+
+# seuss-500-hats
+Why does Bartholomew get in trouble with the king? | He cannot take his hat off | He laughs at the king | He steals the crown | He is late
+What happens each time Bartholomew takes off his hat? | Another hat appears on his head | The hat flies away | It starts to rain | The king sneezes
+What happens with the very last hat? | It is so grand that the king buys it | It disappears | It turns into a bird | It falls in the moat
+
+# seuss-oobleck
+What is the name of the king who is bored with the weather? | King Derwin | King Yertle | King Birtram | King Midas
+What falls from the sky? | Green, sticky Oobleck | Candy | Snow | Frogs
+What does Bartholomew tell the king he must say? | That he is sorry | Thank you | Please go away | Hooray
+
+# seuss-mcelligots-pool
+What is the boy doing at McElligot's Pool? | Fishing | Swimming | Skating | Sailing a boat
+What does the farmer say about the pool? | There are no fish in it | It is magic | It is very deep | It is his
+What does the boy imagine about the pool? | It might flow under the ground to the sea | It is full of gold | It goes to the moon | It is a dragon's home
+
+# seuss-if-i-ran-the-zoo
+What is the boy's name? | Gerald McGrew | Marco | Morris McGurk | Sam
+What would the boy do if he ran the zoo? | Bring in strange new animals from all over | Let all the animals go | Close the zoo | Sell the animals
+Is the boy's zoo real? | No, he is imagining it | Yes, it is in the city | Yes, it is on a farm | It is in a book he read
+
+# seuss-if-i-ran-the-circus
+What is the boy's name? | Morris McGurk | Gerald McGrew | Bartholomew | Marco
+Where would the boy put his circus? | In the empty lot behind Mr. Sneelock's store | On a ship | On the moon | At the zoo
+Who would do all the hard acts in the circus? | Mr. Sneelock | Morris | An elephant | A clown named Bo
+
+# seuss-thidwick
+What does Thidwick let animals do? | Live in his antlers | Ride on his tail | Eat his food | Sleep in his cave
+Why can't Thidwick cross the lake with the other moose? | His guests will not let him go | He is too tired | He cannot swim | He is lost
+How is Thidwick saved at the end? | He sheds his antlers | He grows wings | The hunters go home | The animals leave politely
+
+# seuss-happy-birthday
+Where does this birthday story happen? | Katroo | Who-ville | Mulberry Street | Didd
+Who comes to wake you up on your birthday? | The Birthday Bird | The Cat in the Hat | The Grinch | A Who
+What is this book celebrating? | That you are you, and nobody else is | Christmas | The first day of school | A new baby
+
+# seuss-foot-book
+What is this book all about? | Feet | Hats | Fish | Trees
+What does the book teach along the way? | Opposites, like left and right | Counting to a hundred | Telling time | Colors
+Who is this book made for? | Very young children | Grown-ups | Doctors | Teachers only
+
+# seuss-mr-brown-can-moo
+What can Mr. Brown do very well? | Make all kinds of sounds | Run fast | Fly | Cook
+Which sound does Mr. Brown make? | Moo | Quack only | Nothing | Hello
+What does the book ask the reader? | If they can make the sounds too | If they can count | If they can draw | If they can swim
+
+# seuss-wocket
+Where is the Wocket? | In his pocket | Under the sink | In the clock | In the bed
+What does the boy find all over his house? | Silly made-up creatures | Lost toys | Mice | Money
+What are the creatures' names like? | They rhyme with the place they hide | They are all named Bob | They are numbers | They are colors
+
+# seuss-butter-battle
+Who are the two groups that argue? | The Yooks and the Zooks | The Whos and the Grinches | The Sneetches and the McBeans | The Lorax and the Once-ler
+What do they argue about? | Which side of the bread to butter | Who has the best hats | Who can sing loudest | Whose trees are taller
+What do the two sides keep building? | Bigger and bigger weapons | Bigger houses | Bridges | Sandwiches
+
+# seuss-daisy-head-mayzie
+What grows on Mayzie's head? | A daisy | A tree | A mushroom | A rose
+How do people react at first? | They make a fuss and want to use her to get rich | They ignore it | They are not surprised | They give her a crown
+What does Mayzie learn? | She is loved for who she is | Flowers are scary | Money is best | She should hide
+
+# seuss-marvin-k-mooney
+What does everybody want Marvin to do? | Go now | Come home | Eat his dinner | Go to sleep
+How do they suggest he could leave? | In many different ways, like on skates or by bike | Only by walking | Only by bus | By flying a kite
+What finally happens? | Marvin goes | Marvin stays | Marvin cries | Marvin sings
+
+# seuss-scrambled-eggs-super
+Who wants to make the best scrambled eggs ever? | Peter T. Hooper | Sam-I-am | Marco | Gerald McGrew
+Why doesn't he use regular eggs? | They are too ordinary | He has none | He is allergic | They are too big
+Where does he get the eggs? | From strange birds all over the world | From the store | From his neighbor | From a magic hat
+
+# seuss-read-with-eyes-shut
+Who teaches about reading in this book? | The Cat in the Hat | Horton | The Lorax | Sam-I-am
+What is this book about? | All the things you can learn when you read | How to sleep | How to cook | How to swim
+What does the Cat say about reading with your eyes shut? | It is better to read with your eyes open | It is the best way to read | Everybody does it | It makes you sleepy
+
+# seuss-thinks
+What is this book about? | All the wonderful things you can imagine | Learning to add | How to tie shoes | A trip to the store
+How are the "thinks" in the book? | Silly and wild | Sad and grey | True and serious | Scary
+What does the book want you to do? | Use your imagination | Go to sleep | Clean your room | Be quiet
+
+# seuss-many-colored-days
+What does this book match with colors? | Feelings | Animals | Numbers | Foods
+Which feeling might go with a quiet, gray day? | Feeling slow and low | Feeling silly | Feeling angry | Feeling hungry
+What does the book say about having different days? | It is fine to feel different on different days | You must always be happy | Colors do not matter | Every day is the same
+
+# seuss-kings-stilts
+What does King Birtram love to do after his work is done? | Play on his stilts | Sleep | Eat cake | Go fishing
+What do the Dike Trees protect the kingdom from? | The sea | Dragons | The wind | Robbers
+Who helps the king get his stilts back? | Eric, a page boy | The queen | Lord Droon | Bartholomew
+
+# littlebear-little-bear
+At the start, what does Little Bear ask his mother for because it is cold? | Something to put on | A cup of tea | A story | A fire
+What does Little Bear wear in the end to stay warm? | His own fur coat | Three hats | A blanket | His father's coat
+In "Birthday Soup", what does Mother Bear bring for Little Bear's birthday? | A birthday cake | A new hat | A puppy | A bicycle
+Where does Little Bear pretend to go in his space helmet? | To the moon | To the sea | To the city | To the North Pole
+
+# littlebear-father-bear-comes-home
+Where has Father Bear been? | Fishing at sea | On the moon | At the store | In the city
+What is Little Bear hoping Father Bear might have seen? | A mermaid | A dragon | A whale | A pirate
+Which bird is one of Little Bear's friends? | Owl | Robin | Crow | Eagle
+What problem does Little Bear have that his friends try to stop? | The hiccups | A cold | A bee sting | A lost tooth
+
+# littlebear-little-bears-friend
+What is the name of the little girl who becomes Little Bear's friend? | Emily | Mary | Sally | Ann
+What is the name of her doll? | Lucy | Emily | Molly | Rose
+What happens at the end of summer? | Emily goes home, and they write letters | They move away together | Little Bear goes to school with her | They forget each other
+
+# littlebear-little-bears-visit
+Whom does Little Bear visit? | His Grandmother and Grandfather Bear | Emily | Owl | Father Bear at sea
+What do Little Bear's grandparents do for him during the visit? | Tell him stories | Teach him to swim | Take him to the moon | Buy him a bike
+How does Little Bear feel about the visit? | He loves it and wants to stay | He is bored | He is afraid | He wants to go home right away
+
+# littlebear-a-kiss-for-little-bear
+What does Little Bear send to his Grandmother? | A picture he drew | A cake | A letter | A flower
+What does Grandmother send back? | A kiss | A present | A hat | A cake
+Who carries the kiss along the way? | Hen, Frog, Cat, and others | Only Owl | The mailman | Father Bear
+
+# franklin-in-the-dark
+What is Franklin afraid of? | Crawling into his small, dark shell | Water | Thunder | Bears
+Whom does Franklin ask for help? | Other animals, who are all afraid of something too | His teacher | His grandparents | Nobody
+What helps Franklin at the end? | A night-light | A blanket | A song | A friend sleeping over
+
+# franklin-hurry-up
+Where is Franklin supposed to go? | To Bear's house | To school | To the store | To the beach
+Why is Franklin late? | He stops to play and look at things along the way | His bike broke | He was sick | He got lost
+What does Franklin learn? | To hurry when friends are waiting | That being late is fine | To never visit friends | To take the bus
+
+# franklin-fibs
+What does Franklin say he can do? | Eat seventy-six flies in the blink of an eye | Fly | Swim faster than a fish | Climb the tallest tree
+Why does Franklin tell a fib? | His friends could all do special things | He was angry | He wanted a prize | His teacher asked him to
+What does Franklin learn? | It is better to tell the truth | Fibs are funny | Nobody believes anything | Flies taste good
+
+# franklin-is-lost
+What game is Franklin playing when he gets lost? | Hide-and-seek | Tag | Soccer | Catch
+Where does Franklin get lost? | In the woods | At the store | At school | At the beach
+What does Franklin learn about going off alone? | To tell his parents where he is going | It is always safe | To never play again | To run fast
+
+# franklin-is-bossy
+What does Franklin always want? | To be the boss and choose the games | To play alone | To go home | To be the goalie
+Why do his friends stop playing with him? | He is bossy | He is late | He is slow | He cheats
+What does Franklin learn? | To take turns and share choices | To be the boss forever | To play with nobody | To quit games
+
+# franklin-is-messy
+What is Franklin's problem? | His room is so messy he cannot find things | He has no toys | He is too tidy | His room is too small
+What happens because of the mess? | He loses things he needs | He finds treasure | He gets a prize | Nothing happens
+What does Franklin do at the end? | Cleans up and finds a place for everything | Buys more toys | Moves rooms | Gives up
+
+# franklin-goes-to-school
+How does Franklin feel about his first day of school? | Nervous | Bored | Angry | Sleepy
+Who is Franklin's teacher? | Mr. Owl | Mrs. Bear | Mr. Rabbit | Miss Snail
+How does the first day go? | Better than he expected | Very badly | He goes home early | He falls asleep
+
+# franklin-wants-a-pet
+What kind of pet does Franklin get? | A goldfish | A puppy | A kitten | A bird
+What name does Franklin give his pet? | Goldie | Sparky | Spot | Bubbles
+What do Franklin's parents want him to show first? | That he can take care of a pet | That he can read | That he can swim | That he is tall
+
+# franklin-blanket
+What can't Franklin find at bedtime? | His blanket | His teddy bear | His shell | His night-light
+Is Franklin too old for a blanket, he wonders? | He worries that he is, but he still wants it | He has never had one | He gives it away happily | He doesn't care
+What does Franklin find out about his friends? | They have special things to sleep with too | They laugh at him | They have no blankets | They sleep outside
+
+# franklin-sleepover
+Who sleeps over at Franklin's house? | Bear | Fox | Goose | Snail
+How does Franklin's friend feel during the night? | He misses home | He is very happy all night | He is hungry | He is angry
+What helps the sleepover go well? | Being kind and patient | Staying up all night | Watching scary shows | Eating lots of candy
+
+# franklin-bad-day
+Why does Franklin have a bad day? | His friend Otter has moved away | He lost his shell | It rained all week | He broke his bike
+How does Franklin act on his bad day? | Grumpy and cross | Very happy | Quiet and sleepy | Silly
+What helps Franklin feel better? | Doing something nice for his friend, like writing to her | Eating cake | Going to bed | Yelling
+
+# franklin-tooth-fairy
+What are Franklin's friends losing? | Their teeth | Their toys | Their hats | Their way
+Why can't Franklin lose a tooth? | Turtles do not have teeth | He is too young | He lost them all | He is too old
+How does Franklin still get a surprise? | The tooth fairy leaves something special for him anyway | He finds a coin in the grass | His friends give him teeth | He gets a new shell
+
+# franklin-new-friend
+Who is the new friend who moves next door? | Moose | Bear | Snail | Fox
+Why is Franklin unsure about him at first? | He is very big | He is mean | He is noisy | He cannot speak
+What happens in the end? | They become good friends | Moose moves away | They never talk | Franklin moves away
+
+# franklin-rides-a-bike
+What does Franklin want to learn? | To ride without training wheels | To skate | To swim | To fly a kite
+Why is it hard for Franklin? | He is afraid of falling | His bike is broken | He cannot reach the pedals | It is raining
+How does Franklin learn in the end? | He keeps practicing | A friend rides for him | He gives up | He buys a new bike
+
+# franklin-baby-sister
+What does Franklin get in this book? | A baby sister | A puppy | A new house | A bike
+What is the baby's name? | Harriet | Hannah | Holly | Hazel
+What season is it when Franklin waits for the baby? | Spring | Winter | Summer | Fall
+
+# franklin-thunderstorm
+What is Franklin afraid of? | Thunder and lightning | The dark | Water | Bees
+Where is Franklin when the storm comes? | At a friend's house | At school | At the beach | In the woods
+What helps Franklin feel less scared? | Learning about storms and how to stay safe | Hiding under a bed forever | Running outside | Turning up music
+
+# franklin-hospital
+Why does Franklin go to the hospital? | He has a crack in his shell | He has a cold | He broke his leg | He lost a tooth
+What does Franklin try to be? | Brave | Funny | Quiet | Fast
+Who helps Franklin feel better in the hospital? | His family, the doctor, and his friends | Nobody | Only his teacher | A clown
+
+# pop-charlottes-web
+Who saves Wilbur the pig from being killed when he is born? | Fern | Charlotte | Templeton | Mr. Zuckerman
+What kind of animal is Charlotte? | A spider | A goose | A rat | A sheep
+How does Charlotte save Wilbur's life? | She writes words about him in her web | She hides him | She talks to the farmer | She takes him to the woods
+What kind of animal is Templeton? | A rat | A mouse | A goose | A horse
+Where does Wilbur win a special prize? | At the county fair | At school | In the barn | At the market
+
+# pop-where-the-wild-things-are
+What is Max wearing when he makes mischief? | A wolf suit | A pirate costume | His pajamas | A crown
+What happens to Max's bedroom? | A forest grows in it | It floods with milk | It turns to gold | It flies away
+What do the Wild Things make Max? | Their king | Their dinner | Their servant | Their teacher
+What is waiting for Max when he gets home? | His supper, still hot | His mother, angry | A Wild Thing | Nothing at all
+
+# pop-very-hungry-caterpillar
+Where does the caterpillar hatch from at the start? | A tiny egg on a leaf | A flower | An apple | A cocoon
+Why does the caterpillar get a stomach ache? | He eats too many different foods | He eats a green leaf | He is sick from the rain | He eats nothing
+What does he eat that makes him feel better? | One nice green leaf | A piece of cake | An apple | A pickle
+What does the caterpillar become at the end? | A beautiful butterfly | A moth | A bee | A bird
+
+# pop-goodnight-moon
+Who is going to bed in this book? | A little bunny | A little bear | A little mouse | A little boy
+What color is the great room? | Green | Blue | Red | Yellow
+Who whispers hush? | A quiet old lady | The cow | The moon | The kittens
+
+# pop-corduroy
+What kind of toy is Corduroy? | A teddy bear | A doll | A toy train | A rabbit
+What is missing from Corduroy's overalls? | A button | A pocket | A strap | A patch
+Who buys Corduroy? | Lisa, with money from her piggy bank | A store guard | Lisa's mother | An old man
+Where does Corduroy go looking at night? | Through the department store | To the park | To the zoo | To the toy factory
+
+# pop-frog-and-toad-are-friends
+Who wants to sleep longer when Frog wakes him in spring? | Toad | Frog | A snail | A bird
+Who carries Frog's letter to Toad? | A snail | A bird | A mail carrier | A turtle
+What does Toad lose on a walk with Frog? | A button | His hat | His shoes | His glasses
+Why doesn't Toad want anyone to see him at the river? | He thinks he looks funny in his bathing suit | He cannot swim | He is cold | He is shy of turtles
+
+# pop-curious-george
+Who brings George to the big city? | The man with the yellow hat | A sailor | A zookeeper | A fireman
+Where does George come from? | Africa | The North Pole | A farm | Australia
+What gets George in trouble with the fire department? | He calls them on the telephone | He starts a fire | He steals a fire engine | He rings a bell
+Where does George go to live at the end? | The zoo | A farm | The ship | A circus
+
+# pop-clifford
+What is special about Clifford? | He is a very big red dog | He can talk | He can fly | He is tiny
+Who is Clifford's owner? | Emily Elizabeth | Lisa | Sally | Ramona
+Why is Clifford sometimes a problem? | He is so big that he causes trouble by accident | He bites | He runs away | He barks all night
+
+# pop-amelia-bedelia
+What is Amelia Bedelia's job? | Housekeeper | Teacher | Cook at a school | Nurse
+What does Amelia Bedelia do when the list says to dress the chicken? | She puts clothes on it | She cooks it | She paints it | She hides it
+What does Amelia Bedelia make that saves her job? | A lemon meringue pie | A cake | Cookies | Bread
+
+# pop-make-way-for-ducklings
+What city do Mr. and Mrs. Mallard choose for their home? | Boston | New York | Chicago | Paris
+Who stops the traffic so the ducks can cross the street? | Michael, a police officer | Mr. Mallard | A bus driver | A boy
+Where does the duck family finally make its home? | An island in the Public Garden pond | A rooftop | A farm | A river boat
+
+# pop-the-snowy-day
+What is the boy's name? | Peter | Max | Harold | Corduroy
+What color is his snowsuit? | Red | Blue | Green | Yellow
+What happens to the snowball he puts in his pocket? | It melts | It grows | It turns to ice | It disappears from his hand
+
+# pop-harold-purple-crayon
+What does Harold use to make his adventure? | A purple crayon | A magic wand | A paintbrush | A pencil
+What does Harold draw first, so he can see where he is going? | The moon | A boat | A house | A tree
+How does Harold get back to bed at the end? | He draws his window around the moon | He walks home | His mother finds him | He wakes up
+
+# pop-the-giving-tree
+What kind of tree is it? | An apple tree | A pine tree | An oak tree | A palm tree
+What does the tree give the boy last of all? | Her stump, to sit and rest on | Her apples | Her leaves | Her shade
+What happens to the boy over the story? | He grows up and grows old | He stays a boy | He moves away forever | He becomes a tree
+
+# pop-chicka-chicka-boom-boom
+What do the letters climb? | A coconut tree | A ladder | A mountain | An apple tree
+What happens when all the letters are up the tree? | The tree bends and they fall down | They fly away | They go to sleep | They sing a song
+Which letter says it will meet the others at the top? | A | Z | M | B
+
+# pop-brown-bear
+What question is asked of each animal? | What it sees | What it eats | Where it lives | How old it is
+What unusual colors do some animals have? | A blue horse and a purple cat | A green dog and a pink pig | A red cow and a black bird | They are all brown
+Who is seen at the end of the book? | A teacher and children | A bear | A mother | A farmer
+
+# pop-if-you-give-a-mouse-a-cookie
+What will the mouse ask for after the cookie? | A glass of milk | A sandwich | A bed | A hat
+How does the story end? | Back where it started, with wanting another cookie | With the mouse going home | With a nap | With a party
+What is the book showing? | How one thing leads to another | How to bake cookies | How mice live | How to count
+
+# pop-stellaluna
+What kind of animal is Stellaluna? | A fruit bat | A bird | An owl | A mouse
+Who takes care of Stellaluna after she falls? | A mother bird and her babies | A family of owls | A girl | Other bats
+What does Stellaluna learn? | Friends can be different and still be friends | Birds are better than bats | Bats should eat bugs | She should not fly
+
+# pop-rainbow-fish
+What is special about Rainbow Fish? | He has shining, sparkling scales | He can talk | He is very small | He can fly
+Who gives Rainbow Fish advice? | A wise octopus | A shark | A crab | A whale
+What makes Rainbow Fish happy at the end? | Sharing his scales with others | Keeping all his scales | Swimming alone | Finding treasure
+
+# pop-strega-nona
+What is special about Strega Nona's pot? | It makes pasta when you say the magic words | It makes gold | It can fly | It talks
+Who uses the pot when Strega Nona is away? | Big Anthony | Bambolona | The priest | A cat
+What is Big Anthony's punishment? | He must eat all the pasta | He must leave town | He must sweep the streets | He must sing all day
+
+# pop-miss-nelson-is-missing
+Why is Miss Nelson's class a problem? | The children behave very badly | They are always late | They are too quiet | They have no books
+Who comes to teach when Miss Nelson is missing? | Miss Viola Swamp | Mr. Owl | The principal | A detective
+What do the children learn? | To appreciate kind Miss Nelson | To be even worse | That school is closed | To miss recess
+
+# pop-alexander
+Where does Alexander keep saying he will move to? | Australia | China | The moon | Mexico
+What kind of day is Alexander having? | Terrible, horrible, no good, very bad | Wonderful and fun | Quiet and sleepy | Exciting and lucky
+What does his mother say at the end? | Some days are like that, even in Australia | You can move tomorrow | Everything will be perfect | Go to your room
+
+# pop-chrysanthemum
+What kind of animal is Chrysanthemum? | A mouse | A cat | A rabbit | A bear
+Why is Chrysanthemum sad at school? | The others tease her about her long name | She has no friends at all | She is late | She lost her lunch
+Who helps the class love her name? | Mrs. Twinkle, the music teacher | Her mother | A new student | The principal
+
+# pop-polar-express
+Where does the train take the boy? | The North Pole | The moon | The sea | Paris
+What does the boy ask for as the first gift of Christmas? | A bell from Santa's sleigh | A new bike | A puppy | A train set
+Who can hear the bell ring? | Only people who truly believe | Everyone | Only grown-ups | Only reindeer
+
+# pop-the-mitten
+What does the boy drop in the snow? | A white mitten | A hat | A boot | A scarf
+Who squeezes into the mitten? | Lots of forest animals | Only a mouse | The boy's dog | A snowman
+What makes the animals fly out of the mitten? | A sneeze | A loud noise | The wind | A dog's bark
+
+# pop-caps-for-sale
+Where does the peddler carry his caps? | On top of his head | In a bag | In a cart | On a donkey
+Who takes the caps while he sleeps? | Monkeys | Birds | Children | Robbers
+How does the peddler get his caps back? | He throws his own cap down and the monkeys copy him | He climbs the tree | He calls the police | He buys new ones
+
+# pop-blueberries-for-sal
+What is Sal doing on Blueberry Hill? | Picking blueberries with her mother | Looking for her dog | Flying a kite | Having a picnic
+What sound do the berries make in Sal's pail? | Kuplink, kuplank, kuplunk | Boom, bang | Plop, plop | Tink, tink
+Who gets mixed up with whose mother? | Sal and a little bear cub | Sal and a deer | Two little girls | A bear and a crow
+
+# pop-officer-buckle
+What does Officer Buckle teach children about? | Safety tips | Math | Reading | Music
+What does Gloria do while Officer Buckle talks? | Acts out the tips behind his back | Sleeps | Barks loudly | Runs away
+What do Officer Buckle and Gloria learn? | They are better as a team | Dogs should stay home | Safety is boring | Nobody listens
+
+# pop-charlie-chocolate-factory
+What does Charlie need to visit the chocolate factory? | A golden ticket | A golden key | A secret password | A map
+Who owns the chocolate factory? | Willy Wonka | Grandpa Joe | Augustus Gloop | Mr. Salt
+Who goes with Charlie to the factory? | Grandpa Joe | His mother | His teacher | His best friend
+Who are the small workers in the factory? | The Oompa-Loompas | The Munchkins | Elves | Robots
+What happens to Augustus Gloop? | He falls into the chocolate river | He turns into a blueberry | He goes into the television | He is thrown down a chute
+
+# pop-matilda
+What does Matilda love to do more than anything? | Read books | Watch television | Play sports | Sing
+Who is Matilda's kind teacher? | Miss Honey | Miss Trunchbull | Mrs. Phelps | Miss Nelson
+Who is the cruel headmistress? | Miss Trunchbull | Miss Honey | Mrs. Wormwood | Miss Viola Swamp
+What special power does Matilda discover? | She can move things with her eyes | She can fly | She can become invisible | She can talk to animals
+
+# pop-stuart-little
+What kind of animal is Stuart? | A mouse | A rat | A hamster | A cat
+Who is the bird that Stuart becomes friends with? | Margalo | Snowbell | Wilbur | Stellaluna
+What race does Stuart sail in? | A toy sailboat race in Central Park | A river race | An ocean race | A car race
+
+# pop-ramona-the-pest
+What grade is Ramona starting? | Kindergarten | Third grade | First grade | Preschool
+Who is Ramona's teacher? | Miss Binney | Miss Honey | Mrs. Twinkle | Mr. Owl
+What does Ramona keep wanting to pull? | Susan's curls | The fire alarm | A loose tooth | The teacher's chair
+
+# pop-dinosaurs-before-dark
+What are the names of the brother and sister? | Jack and Annie | Peter and Wendy | Hansel and Grethel | Max and Ruby
+What do they find in the woods? | A tree house full of books | A cave | A dinosaur egg | A boat
+Where do the books take them in this story? | Back to the time of dinosaurs | To the moon | To a castle | To the ocean
+What does Jack find that has the letter M on it? | A gold medallion | A book | A hat | A key
+
+# pop-junie-b-jones-bus
+Why doesn't Junie B. want to ride the bus home? | She thinks it is stupid and smelly, and is afraid of it | She has no ticket | It is raining | She wants to walk
+What does Junie B. do instead of getting on the bus? | She hides in the school | She runs home | She calls her mother | She rides a bike
+Who finds Junie B. at the end? | The school janitor | Her teacher | Her grandmother | The principal
+
+# pop-sarah-plain-and-tall
+Where does Sarah come from? | Maine, by the sea | The city | Texas | The mountains
+What are the names of the two children? | Anna and Caleb | Jack and Annie | Peter and Lucy | Max and Sal
+What does Sarah miss from home? | The sea | Her cat | Snow | Her school
+
+# pop-island-of-the-blue-dolphins
+What is the name of the girl who lives alone on the island? | Karana | Sacagawea | Matilda | Opal
+What is the name of the dog who becomes her friend? | Rontu | Winn-Dixie | Old Dan | Clifford
+How long does Karana live alone on the island? | Many years | One summer | A week | One night
+
+# pop-hatchet
+What is the boy's name? | Brian | Billy | Jess | Charlie
+How does he end up alone in the wilderness? | The small plane he is in crashes | He runs away | He gets lost hiking | His boat sinks
+What gift from his mother helps him survive? | A hatchet | A compass | A knife | A map
+
+# pop-where-the-red-fern-grows
+What is the boy's name? | Billy | Brian | Charlie | Jack
+What are the names of his two hunting dogs? | Old Dan and Little Ann | Rontu and Max | Clifford and Spot | Buck and Belle
+How does Billy get the money to buy his dogs? | He saves for two years | He wins a contest | His father gives it to him | He finds it
+
+# pop-because-of-winn-dixie
+Where does Opal find the dog? | In a grocery store | At the beach | In a park | At church
+Why is the dog named Winn-Dixie? | After the store where she found him | After her father | After a song | After a friend
+What does Winn-Dixie help Opal do? | Make new friends in her new town | Win a race | Find her way home | Learn to swim
+
+# pop-tale-of-despereaux
+What is special about Despereaux? | He is a very small mouse with big ears | He is a giant rat | He can fly | He is a knight
+Whom does Despereaux love? | Princess Pea | Miggery Sow | Gloria | Charlotte
+What does Despereaux love to read? | Books, which most mice nibble | Maps | Letters | Signs

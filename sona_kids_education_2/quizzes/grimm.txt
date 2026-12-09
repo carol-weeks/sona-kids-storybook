@@ -1,0 +1,160 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Quiz questions for the best known Grimm tales. Written for this app.
+# The other tales get questions made from their own words by quizmaker.py.
+# A line: question | the right answer | wrong answer | wrong answer | wrong answer
+
+# grimm-the-frog-king-or-iron-henry
+What does the princess drop into the well? | Her golden ball | Her crown | Her ring | Her shoe
+Who is the frog really? | A king's son under a spell | A wizard | The princess's brother | A fisherman
+
+# grimm-the-wolf-and-the-seven-little-kids
+Where does the youngest little kid hide from the wolf? | In the clock-case | Under the bed | In the oven | Up the chimney
+What does the mother goat put into the wolf's stomach? | Stones | Sand | Apples | Water
+
+# grimm-rapunzel
+Where does the enchantress keep Rapunzel? | In a tower with no door | In a cave | In a deep well | In a glass box
+What does the prince climb to reach Rapunzel? | Her long hair | A ladder | A vine | A rope of silk
+
+# grimm-hansel-and-grethel
+What do Hansel and Grethel find in the forest? | A little house made of bread and cake | A castle of ice | A golden tree | A talking bear
+Who saves Hansel by pushing the witch into the oven? | Grethel | Their father | A huntsman | A white duck
+
+# grimm-the-fisherman-and-his-wife
+What does the fisherman catch? | A flounder that is an enchanted prince | A golden fish that can sing | A mermaid | An old boot full of gold
+Why does the wife end up with nothing at all? | She keeps wishing for more and more | She lets the fish go | She is too lazy | She forgets to say thank you
+
+# grimm-the-valiant-little-tailor
+What does the little tailor kill with one blow? | Seven flies | Seven giants | Seven wolves | Seven bears
+How does the tailor trick the giant into thinking he is strong? | He squeezes a cheese as if it were a stone | He lifts a whole tree | He shouts very loudly | He drinks a whole river
+
+# grimm-cinderella
+Where does Cinderella go to wish for help? | Her mother's grave, under a hazel tree | A fairy's castle | The king's garden | A magic well
+What do the birds help Cinderella pick out of the ashes? | Lentils | Coins | Pearls | Feathers
+
+# grimm-mother-holle
+When the girl shakes Mother Holle's feather bed, what happens on earth? | Snow falls on the earth | It rains | The wind blows | The sun comes out
+What falls on the hard-working girl when she goes home? | A shower of gold | A shower of flowers | A shower of pitch | Snowflakes
+
+# grimm-the-seven-ravens
+Why do the seven brothers turn into ravens? | Their father wished it in anger | A witch bit them | They ate magic berries | They flew too high
+Where does the sister find her brothers? | In the glass mountain | At the bottom of the sea | In the sun | In a cave of gold
+
+# grimm-little-red-cap
+Whom is Little Red-Cap going to visit? | Her grandmother | Her aunt | The huntsman | Her best friend
+Who saves Little Red-Cap and her grandmother? | A huntsman | A woodcutter's dog | Her mother | A kind bear
+
+# grimm-the-bremen-town-musicians
+Which animals travel together to be town musicians? | A donkey, a dog, a cat, and a cock | A horse, a goat, a pig, and a duck | A cow, a sheep, a fox, and a hen | A bear, a wolf, a hare, and an owl
+Whom do the animals frighten out of a house in the forest? | Robbers | Soldiers | A witch | Giants
+
+# grimm-the-elves
+Who makes the shoes for the poor shoemaker during the night? | Two little elves | His wife | A fairy | The neighbours
+What do the shoemaker and his wife make to thank the elves? | Tiny clothes | A cake | A little house | Tiny shoes
+
+# grimm-the-six-swans
+What does the sister sew for her brothers to break the spell? | Six little shirts | Six hats | Six pairs of shoes | Six cloaks
+What must the sister never do for six years? | Speak or laugh | Eat bread | Sleep in a bed | Look in a mirror
+
+# grimm-briar-rose
+What pricks the princess and makes her fall asleep? | A spindle | A rose thorn | A needle | A pin
+How long does the princess sleep? | A hundred years | Seven years | One night | Forever
+
+# grimm-little-snow-white
+Whom does the wicked queen ask, "Who is the fairest of them all"? | Her looking-glass | Her huntsman | A magic bird | The king
+Who takes Snow-white into their little house? | Seven dwarfs | Three bears | A kind witch | A huntsman's family
+
+# grimm-rumpelstiltskin
+What must the miller's daughter spin into gold? | Straw | Wool | Grass | Sand
+How does the queen save her child? | She guesses the little man's name | She hides the baby | She gives him all her gold | She runs away
+
+# grimm-the-golden-goose
+Why is Dummling given the golden goose? | He shares his food with a little grey man | He wins a race | He finds it in a river | He buys it with his last coin
+What happens to people who touch the golden goose? | They stick fast to it | They turn to gold | They fall asleep | They start to sing
+
+# grimm-hans-in-luck
+What does Hans get for seven years of work? | A lump of gold as big as his head | A horse | A cow | A bag of coins
+How does Hans feel at the end, with nothing left? | Happy and free | Sad and angry | Hungry and cold | Frightened
+
+# grimm-the-goose-girl
+What is the name of the princess's horse, who can talk? | Falada | Pegasus | Merrylegs | Ginger
+Who takes the princess's place and pretends to be the bride? | Her waiting-maid | Her sister | A witch | Conrad
+
+# grimm-the-water-of-life
+Why do the three princes look for the Water of Life? | To cure their sick father | To become rich | To win a princess | To put out a fire
+Who helps the youngest prince because he is kind and polite? | A dwarf | A giant | A fox | A raven
+
+# grimm-the-shoes-that-were-danced-to-pieces
+How many princesses wear out their shoes every night? | Twelve | Three | Seven | Six
+What helps the soldier follow the princesses without being seen? | A cloak that makes him invisible | A magic lamp | A pair of wings | A sleeping potion
+
+# grimm-snow-white-and-rose-red
+Who knocks at the door on a snowy winter night? | A bear | A wolf | A prince | A dwarf
+Who is ungrateful each time the sisters help him? | A dwarf | The bear | Their mother | A fisherman
+
+# grimm-the-hare-and-the-hedgehog
+How does the hedgehog win the race against the hare? | His wife waits at the other end of the field | He runs very fast | He takes a short cut | He rides on a dog
+Why did the hare laugh at the hedgehog? | Because of his crooked legs | Because he was small | Because he was slow to speak | Because he had prickles
+
+# grimm-sweet-porridge
+What does the little pot do when you say the magic words? | It cooks sweet porridge | It sings | It makes gold | It washes dishes
+What goes wrong when the mother forgets the words to stop it? | Porridge fills the house and the whole town | The pot breaks | The pot flies away | The porridge burns
+
+# grimm-the-star-money
+What does the little girl do with all she has? | She gives it away to people in need | She sells it | She hides it | She loses it
+What falls from the sky for her? | Stars that are pieces of money | Rain | Flowers | Snow
+
+# grimm-the-old-man-and-his-grandson
+What do the son and his wife make the old man eat from? | A little wooden bowl | A golden plate | A cup | A bucket
+What is the little grandson making from wood? | A trough for his parents when they are old | A toy boat | A stool | A spoon for his grandfather
+
+# grimm-the-twelve-brothers
+What do the twelve brothers turn into when the sister picks twelve lilies? | Ravens | Swans | Stones | Wolves
+How long must the sister stay silent to save them? | Seven years | One year | Twelve days | A hundred years
+
+# grimm-the-golden-bird
+Which animal gives the youngest son good advice? | A fox | A horse | An owl | A bear
+What does the king first want the sons to catch? | The golden bird | A golden horse | A white stag | A silver fish
+
+# grimm-the-queen-bee
+Which animals does Simpleton keep his brothers from harming? | Ants, ducks, and bees | Frogs, fish, and birds | Mice, cats, and dogs | Snails, worms, and spiders
+How does Simpleton choose the youngest princess? | The queen bee lands on the lips that ate honey | She wears a crown | She is the tallest | She sings a song
+
+# grimm-iron-john
+Where does the king's son meet the wild man, Iron John? | Locked in a cage at the castle | In a church | On a ship | In a golden castle
+What happens to the boy's hair when he dips it in the well? | It turns to gold | It turns white | It falls out | It grows very long
+
+# grimm-king-thrushbeard
+Why do people call the king "Thrushbeard"? | The princess said his chin looked like a thrush's beak | He kept birds | He had a beard full of feathers | He sang like a thrush
+What does the proud princess learn at the end? | The poor man she married was King Thrushbeard | She is really a fiddler | The king has died | Her father is poor
+
+# grimm-the-three-feathers
+How does the king decide where each son will go? | He blows three feathers into the air | He throws dice | He draws straws | He asks a wise woman
+Who helps Dummling under the ground? | A big fat toad | A dwarf | A mole | A fairy
+
+# grimm-the-straw-the-coal-and-the-bean
+What happens to the bean when it laughs too hard? | It bursts | It falls asleep | It rolls away | It turns black
+Who sews the bean together again? | A tailor | The coal | The straw | A cook
+
+# grimm-the-wishing-table-the-gold-ass-and-the-cudgel-in-the-sack
+What happens when you say "Little table, spread yourself"? | It fills with good food | It flies | It turns to gold | It walks away
+What does the gold-ass do when its master says "Bricklebrit"? | Gold pieces fall from it | It sings | It runs very fast | It talks
+
+# grimm-one-eye-two-eyes-and-three-eyes
+Why are her sisters unkind to Two-eyes? | She looks like ordinary people | She is very rich | She is the oldest | She cannot sing
+What does Two-eyes's little goat bring her? | A table covered with food | Golden shoes | A new dress | A magic key
+
+# grimm-the-golden-key
+What does the poor boy find in the snow? | A golden key, and then an iron chest | A lost puppy | A silver coin | A pair of shoes
+What is unusual about the end of this story? | We never learn what is in the chest | Everybody turns to stone | The boy is a king | It ends with a song
+
+# grimm-little-brother-and-little-sister
+What happens when Little Brother drinks from the enchanted brook? | He turns into a fawn | He falls asleep | He turns into a tiger | He becomes very tall
+Where do brother and sister live in the forest? | A little empty house | A cave | A tree | A castle
+
+# grimm-thumbling
+How big is Thumbling? | No bigger than a thumb | As big as a cat | As tall as his father | As small as a bee
+Where does Thumbling sit to drive the horse? | In the horse's ear | On its tail | On the cart | On its back
+
+# grimm-jorinda-and-joringel
+What does the witch turn young girls into? | Birds | Stones | Trees | Cats
+What breaks the witch's spell for Joringel? | A blood-red flower with a pearl in it | A golden key | A kiss | A song

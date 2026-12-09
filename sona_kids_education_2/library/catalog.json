@@ -1,0 +1,4522 @@
+[
+{
+"id": "a-little-princess",
+"title": "A Little Princess",
+"author": "Frances Hodgson Burnett",
+"shelf": "classics",
+"parts": 19,
+"words": 66204
+},
+{
+"id": "the-adventures-of-tom-sawyer",
+"title": "The Adventures of Tom Sawyer",
+"author": "Mark Twain",
+"shelf": "classics",
+"parts": 35,
+"words": 69746
+},
+{
+"id": "adventures-of-huckleberry-finn",
+"title": "Adventures of Huckleberry Finn",
+"author": "Mark Twain",
+"shelf": "classics",
+"parts": 43,
+"words": 109783
+},
+{
+"id": "the-secret-garden",
+"title": "The Secret Garden",
+"author": "Frances Hodgson Burnett",
+"shelf": "classics",
+"parts": 27,
+"words": 80310
+},
+{
+"id": "little-lord-fauntleroy",
+"title": "Little Lord Fauntleroy",
+"author": "Frances Hodgson Burnett",
+"shelf": "classics",
+"parts": 15,
+"words": 58306
+},
+{
+"id": "alices-adventures-in-wonderland",
+"title": "Alice's Adventures in Wonderland",
+"author": "Lewis Carroll",
+"shelf": "classics",
+"parts": 12,
+"words": 26309
+},
+{
+"id": "through-the-looking-glass",
+"title": "Through the Looking-Glass",
+"author": "Lewis Carroll",
+"shelf": "classics",
+"parts": 11,
+"words": 29067
+},
+{
+"id": "the-wonderful-wizard-of-oz",
+"title": "The Wonderful Wizard of Oz",
+"author": "L. Frank Baum",
+"shelf": "classics",
+"parts": 24,
+"words": 39109
+},
+{
+"id": "peter-pan",
+"title": "Peter Pan",
+"author": "J. M. Barrie",
+"shelf": "classics",
+"parts": 17,
+"words": 47017
+},
+{
+"id": "the-wind-in-the-willows",
+"title": "The Wind in the Willows",
+"author": "Kenneth Grahame",
+"shelf": "classics",
+"parts": 12,
+"words": 58301
+},
+{
+"id": "black-beauty",
+"title": "Black Beauty",
+"author": "Anna Sewell",
+"shelf": "classics",
+"parts": 49,
+"words": 59485
+},
+{
+"id": "heidi",
+"title": "Heidi",
+"author": "Johanna Spyri",
+"shelf": "classics",
+"parts": 23,
+"words": 91105
+},
+{
+"id": "the-jungle-book",
+"title": "The Jungle Book",
+"author": "Rudyard Kipling",
+"shelf": "classics",
+"parts": 14,
+"words": 50746
+},
+{
+"id": "just-so-stories",
+"title": "Just So Stories",
+"author": "Rudyard Kipling",
+"shelf": "classics",
+"parts": 12,
+"words": 28644
+},
+{
+"id": "the-adventures-of-pinocchio",
+"title": "The Adventures of Pinocchio",
+"author": "Carlo Collodi",
+"shelf": "classics",
+"parts": 36,
+"words": 39744
+},
+{
+"id": "treasure-island",
+"title": "Treasure Island",
+"author": "Robert Louis Stevenson",
+"shelf": "classics",
+"parts": 33,
+"words": 67673
+},
+{
+"id": "anne-of-green-gables",
+"title": "Anne of Green Gables",
+"author": "L. M. Montgomery",
+"shelf": "classics",
+"parts": 38,
+"words": 101964
+},
+{
+"id": "pollyanna",
+"title": "Pollyanna",
+"author": "Eleanor H. Porter",
+"shelf": "classics",
+"parts": 32,
+"words": 55340
+},
+{
+"id": "rebecca-of-sunnybrook-farm",
+"title": "Rebecca of Sunnybrook Farm",
+"author": "Kate Douglas Wiggin",
+"shelf": "classics",
+"parts": 31,
+"words": 73353
+},
+{
+"id": "the-story-of-doctor-dolittle",
+"title": "The Story of Doctor Dolittle",
+"author": "Hugh Lofting",
+"shelf": "classics",
+"parts": 21,
+"words": 24691
+},
+{
+"id": "the-railway-children",
+"title": "The Railway Children",
+"author": "E. Nesbit",
+"shelf": "classics",
+"parts": 14,
+"words": 59141
+},
+{
+"id": "five-children-and-it",
+"title": "Five Children and It",
+"author": "E. Nesbit",
+"shelf": "classics",
+"parts": 11,
+"words": 53484
+},
+{
+"id": "the-velveteen-rabbit",
+"title": "The Velveteen Rabbit",
+"author": "Margery Williams",
+"shelf": "picture",
+"parts": 1,
+"words": 3894
+},
+{
+"id": "the-tale-of-peter-rabbit",
+"title": "The Tale of Peter Rabbit",
+"author": "Beatrix Potter",
+"shelf": "picture",
+"parts": 1,
+"words": 948
+},
+{
+"id": "the-tale-of-benjamin-bunny",
+"title": "The Tale of Benjamin Bunny",
+"author": "Beatrix Potter",
+"shelf": "picture",
+"parts": 1,
+"words": 1118
+},
+{
+"id": "grimm-the-frog-king-or-iron-henry",
+"title": "The Frog-King, or Iron Henry",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 1410
+},
+{
+"id": "grimm-cat-and-mouse-in-partnership",
+"title": "Cat and Mouse in Partnership",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 975
+},
+{
+"id": "grimm-our-ladys-child",
+"title": "Our Lady’s Child",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 1899
+},
+{
+"id": "grimm-the-story-of-the-youth-who-went-forth-to-learn-what-fear-was",
+"title": "The Story of the Youth Who Went Forth to Learn What Fear Was",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 3800
+},
+{
+"id": "grimm-the-wolf-and-the-seven-little-kids",
+"title": "The Wolf and the Seven Little Kids",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 1107
+},
+{
+"id": "grimm-faithful-john",
+"title": "Faithful John",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 3128
+},
+{
+"id": "grimm-the-good-bargain",
+"title": "The Good Bargain",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 1709
+},
+{
+"id": "grimm-the-wonderful-musician",
+"title": "The Wonderful Musician",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 1062
+},
+{
+"id": "grimm-the-twelve-brothers",
+"title": "The Twelve Brothers",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 1975
+},
+{
+"id": "grimm-the-pack-of-ragamuffins",
+"title": "The Pack of Ragamuffins",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 812
+},
+{
+"id": "grimm-little-brother-and-little-sister",
+"title": "Little Brother and Little Sister",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 2420
+},
+{
+"id": "grimm-rapunzel",
+"title": "Rapunzel",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 1433
+},
+{
+"id": "grimm-the-three-little-men-in-the-wood",
+"title": "The Three Little Men in the Wood",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 2035
+},
+{
+"id": "grimm-the-three-spinners",
+"title": "The Three Spinners",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 907
+},
+{
+"id": "grimm-hansel-and-grethel",
+"title": "Hansel and Grethel",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 2946
+},
+{
+"id": "grimm-the-three-snake-leaves",
+"title": "The Three Snake-Leaves",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 1437
+},
+{
+"id": "grimm-the-white-snake",
+"title": "The White Snake",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 1601
+},
+{
+"id": "grimm-the-straw-the-coal-and-the-bean",
+"title": "The Straw, the Coal, and the Bean",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 504
+},
+{
+"id": "grimm-the-fisherman-and-his-wife",
+"title": "The Fisherman and His Wife",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 3061
+},
+{
+"id": "grimm-the-valiant-little-tailor",
+"title": "The Valiant Little Tailor",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 3345
+},
+{
+"id": "grimm-cinderella",
+"title": "Cinderella",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 2632
+},
+{
+"id": "grimm-the-riddle",
+"title": "The Riddle",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 1147
+},
+{
+"id": "grimm-the-mouse-the-bird-and-the-sausage",
+"title": "The Mouse, the Bird, and the Sausage",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 629
+},
+{
+"id": "grimm-mother-holle",
+"title": "Mother Holle",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 1194
+},
+{
+"id": "grimm-the-seven-ravens",
+"title": "The Seven Ravens",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 944
+},
+{
+"id": "grimm-little-red-cap",
+"title": "Little Red-Cap",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 1376
+},
+{
+"id": "grimm-the-bremen-town-musicians",
+"title": "The Bremen Town-Musicians",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 1263
+},
+{
+"id": "grimm-the-singing-bone",
+"title": "The Singing Bone",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 738
+},
+{
+"id": "grimm-the-devil-with-the-three-golden-hairs",
+"title": "The Devil With the Three Golden Hairs",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 2539
+},
+{
+"id": "grimm-the-louse-and-the-flea",
+"title": "The Louse and the Flea",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 455
+},
+{
+"id": "grimm-the-girl-without-hands",
+"title": "The Girl Without Hands",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 2332
+},
+{
+"id": "grimm-clever-hans",
+"title": "Clever Hans",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 893
+},
+{
+"id": "grimm-the-three-languages",
+"title": "The Three Languages",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 946
+},
+{
+"id": "grimm-clever-elsie",
+"title": "Clever Elsie",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 1332
+},
+{
+"id": "grimm-the-tailor-in-heaven",
+"title": "The Tailor in Heaven",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 774
+},
+{
+"id": "grimm-the-wishing-table-the-gold-ass-and-the-cudgel-in-the-sack",
+"title": "The Wishing-Table, the Gold-Ass, and the Cudgel in the Sack",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 3815
+},
+{
+"id": "grimm-thumbling",
+"title": "Thumbling",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 2216
+},
+{
+"id": "grimm-the-wedding-of-mrs-fox",
+"title": "The Wedding of Mrs. Fox",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 787
+},
+{
+"id": "grimm-the-elves",
+"title": "The Elves",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 1173
+},
+{
+"id": "grimm-the-robber-bridegroom",
+"title": "The Robber Bridegroom",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 1384
+},
+{
+"id": "grimm-herr-korbes",
+"title": "Herr Korbes",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 391
+},
+{
+"id": "grimm-the-godfather",
+"title": "The Godfather",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 626
+},
+{
+"id": "grimm-frau-trude",
+"title": "Frau Trude",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 301
+},
+{
+"id": "grimm-godfather-death",
+"title": "Godfather Death",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 1224
+},
+{
+"id": "grimm-thumbling-as-journeyman",
+"title": "Thumbling as Journeyman",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 1614
+},
+{
+"id": "grimm-fitchers-bird",
+"title": "Fitcher’s Bird",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 1404
+},
+{
+"id": "grimm-the-juniper-tree",
+"title": "The Juniper-Tree",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 3076
+},
+{
+"id": "grimm-old-sultan",
+"title": "Old Sultan",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 864
+},
+{
+"id": "grimm-the-six-swans",
+"title": "The Six Swans",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 1987
+},
+{
+"id": "grimm-briar-rose",
+"title": "Briar-Rose",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 1318
+},
+{
+"id": "grimm-fundevogel-bird-foundling",
+"title": "Fundevogel (Bird-foundling)",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 956
+},
+{
+"id": "grimm-king-thrushbeard",
+"title": "King Thrushbeard",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 1641
+},
+{
+"id": "grimm-little-snow-white",
+"title": "Little Snow-white",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 3102
+},
+{
+"id": "grimm-the-knapsack-the-hat-and-the-horn",
+"title": "The Knapsack, the Hat, and the Horn",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 2324
+},
+{
+"id": "grimm-rumpelstiltskin",
+"title": "Rumpelstiltskin",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 1084
+},
+{
+"id": "grimm-sweetheart-roland",
+"title": "Sweetheart Roland",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 1479
+},
+{
+"id": "grimm-the-golden-bird",
+"title": "The Golden Bird",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 3081
+},
+{
+"id": "grimm-the-dog-and-the-sparrow",
+"title": "The Dog and the Sparrow",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 1200
+},
+{
+"id": "grimm-frederick-and-catherine",
+"title": "Frederick and Catherine",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 2573
+},
+{
+"id": "grimm-the-two-brothers",
+"title": "The Two Brothers",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 8568
+},
+{
+"id": "grimm-the-little-peasant",
+"title": "The Little Peasant",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 2076
+},
+{
+"id": "grimm-the-queen-bee",
+"title": "The Queen Bee",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 808
+},
+{
+"id": "grimm-the-three-feathers",
+"title": "The Three Feathers",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 1016
+},
+{
+"id": "grimm-the-golden-goose",
+"title": "The Golden Goose",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 1088
+},
+{
+"id": "grimm-allerleirauh",
+"title": "Allerleirauh",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 2176
+},
+{
+"id": "grimm-the-hares-bride",
+"title": "The Hare’s Bride",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 483
+},
+{
+"id": "grimm-the-twelve-huntsmen",
+"title": "The Twelve Huntsmen",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 1084
+},
+{
+"id": "grimm-the-thief-and-his-master",
+"title": "The Thief and his Master",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 799
+},
+{
+"id": "grimm-jorinda-and-joringel",
+"title": "Jorinda and Joringel",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 937
+},
+{
+"id": "grimm-the-three-sons-of-fortune",
+"title": "The Three Sons of Fortune",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 982
+},
+{
+"id": "grimm-how-six-men-got-on-in-the-world",
+"title": "How Six Men Got on in the World",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 2071
+},
+{
+"id": "grimm-the-wolf-and-the-man",
+"title": "The Wolf and the Man",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 406
+},
+{
+"id": "grimm-the-wolf-and-the-fox",
+"title": "The Wolf and the Fox",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 717
+},
+{
+"id": "grimm-the-fox-and-his-cousin",
+"title": "The Fox and His Cousin",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 374
+},
+{
+"id": "grimm-the-fox-and-the-cat",
+"title": "The Fox and the Cat",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 288
+},
+{
+"id": "grimm-the-pink",
+"title": "The Pink",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 1800
+},
+{
+"id": "grimm-clever-grethel",
+"title": "Clever Grethel",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 919
+},
+{
+"id": "grimm-the-old-man-and-his-grandson",
+"title": "The Old Man and His Grandson",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 249
+},
+{
+"id": "grimm-the-water-nix",
+"title": "The Water-Nix",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 301
+},
+{
+"id": "grimm-the-death-of-the-little-hen",
+"title": "The Death of the Little Hen",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 668
+},
+{
+"id": "grimm-brother-lustig",
+"title": "Brother Lustig",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 4142
+},
+{
+"id": "grimm-gambling-hansel",
+"title": "Gambling Hansel",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 981
+},
+{
+"id": "grimm-hans-in-luck",
+"title": "Hans in Luck",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 2047
+},
+{
+"id": "grimm-hans-married",
+"title": "Hans Married",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 443
+},
+{
+"id": "grimm-the-gold-children",
+"title": "The Gold-Children",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 1928
+},
+{
+"id": "grimm-the-fox-and-the-geese",
+"title": "The Fox and the Geese",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 229
+},
+{
+"id": "grimm-the-poor-man-and-the-rich-man",
+"title": "The Poor Man and the Rich Man",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 1729
+},
+{
+"id": "grimm-the-singing-springing-lark",
+"title": "The Singing, Springing Lark",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 2338
+},
+{
+"id": "grimm-the-goose-girl",
+"title": "The Goose-Girl",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 2212
+},
+{
+"id": "grimm-the-young-giant",
+"title": "The Young Giant",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 3091
+},
+{
+"id": "grimm-the-gnome",
+"title": "The Gnome",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 1854
+},
+{
+"id": "grimm-the-king-of-the-golden-mountain",
+"title": "The King of the Golden Mountain",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 2429
+},
+{
+"id": "grimm-the-raven",
+"title": "The Raven",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 2261
+},
+{
+"id": "grimm-the-peasants-wise-daughter",
+"title": "The Peasant’s Wise Daughter",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 1425
+},
+{
+"id": "grimm-old-hildebrand",
+"title": "Old Hildebrand",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 1323
+},
+{
+"id": "grimm-the-three-little-birds",
+"title": "The Three Little Birds",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 1440
+},
+{
+"id": "grimm-the-water-of-life",
+"title": "The Water of Life",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 2319
+},
+{
+"id": "grimm-doctor-knowall",
+"title": "Doctor Knowall",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 771
+},
+{
+"id": "grimm-the-spirit-in-the-bottle",
+"title": "The Spirit in the Bottle",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 1786
+},
+{
+"id": "grimm-the-devils-sooty-brother",
+"title": "The Devil’s Sooty Brother",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 1263
+},
+{
+"id": "grimm-bearskin",
+"title": "Bearskin",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 1980
+},
+{
+"id": "grimm-the-willow-wren-and-the-bear",
+"title": "The Willow-Wren and the Bear",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 913
+},
+{
+"id": "grimm-sweet-porridge",
+"title": "Sweet Porridge",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 245
+},
+{
+"id": "grimm-wise-folks",
+"title": "Wise Folks",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 1582
+},
+{
+"id": "grimm-stories-about-snakes",
+"title": "Stories about Snakes",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 518
+},
+{
+"id": "grimm-the-poor-millers-boy-and-the-cat",
+"title": "The Poor Miller’s Boy and the Cat",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 1398
+},
+{
+"id": "grimm-the-two-travellers",
+"title": "The Two Travellers",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 4176
+},
+{
+"id": "grimm-hans-the-hedgehog",
+"title": "Hans the Hedgehog",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 2118
+},
+{
+"id": "grimm-the-shroud",
+"title": "The Shroud",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 256
+},
+{
+"id": "grimm-the-jew-among-thorns",
+"title": "The Jew Among Thorns",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 1792
+},
+{
+"id": "grimm-the-skilful-huntsman",
+"title": "The Skilful Huntsman",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 2349
+},
+{
+"id": "grimm-the-flail-from-heaven",
+"title": "The Flail From Heaven",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 396
+},
+{
+"id": "grimm-the-two-kings-children",
+"title": "The Two Kings’ Children",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 3418
+},
+{
+"id": "grimm-the-cunning-little-tailor",
+"title": "The Cunning Little Tailor",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 1216
+},
+{
+"id": "grimm-the-bright-sun-brings-it-to-light",
+"title": "The Bright Sun Brings It to Light",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 541
+},
+{
+"id": "grimm-the-blue-light",
+"title": "The Blue Light",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 1750
+},
+{
+"id": "grimm-the-wilful-child",
+"title": "The Wilful Child",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 142
+},
+{
+"id": "grimm-the-three-army-surgeons",
+"title": "The Three Army-Surgeons",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 1087
+},
+{
+"id": "grimm-the-seven-swabians",
+"title": "The Seven Swabians",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 1021
+},
+{
+"id": "grimm-the-three-apprentices",
+"title": "The Three Apprentices",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 1165
+},
+{
+"id": "grimm-the-kings-son-who-feared-nothing",
+"title": "The King’s Son Who Feared Nothing",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 2138
+},
+{
+"id": "grimm-donkey-cabbages",
+"title": "Donkey Cabbages",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 2634
+},
+{
+"id": "grimm-the-old-woman-in-the-wood",
+"title": "The Old Woman in the Wood",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 916
+},
+{
+"id": "grimm-the-three-brothers",
+"title": "The Three Brothers",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 659
+},
+{
+"id": "grimm-the-devil-and-his-grandmother",
+"title": "The Devil and his Grandmother",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 1248
+},
+{
+"id": "grimm-ferdinand-the-faithful",
+"title": "Ferdinand the Faithful",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 1991
+},
+{
+"id": "grimm-the-iron-stove",
+"title": "The Iron Stove",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 2201
+},
+{
+"id": "grimm-the-lazy-spinner",
+"title": "The Lazy Spinner",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 767
+},
+{
+"id": "grimm-the-four-skilful-brothers",
+"title": "The Four Skilful Brothers",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 1663
+},
+{
+"id": "grimm-one-eye-two-eyes-and-three-eyes",
+"title": "One-eye, Two-eyes, and Three-eyes",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 2641
+},
+{
+"id": "grimm-fair-katrinelje-and-pif-paf-poltrie",
+"title": "Fair Katrinelje and Pif-Paf-Poltrie",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 304
+},
+{
+"id": "grimm-the-fox-and-the-horse",
+"title": "The Fox and the Horse",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 481
+},
+{
+"id": "grimm-the-shoes-that-were-danced-to-pieces",
+"title": "The Shoes That Were Danced to Pieces",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 1464
+},
+{
+"id": "grimm-the-six-servants",
+"title": "The Six Servants",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 2706
+},
+{
+"id": "grimm-the-white-bride-and-the-black-one",
+"title": "The White Bride and the Black One",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 1545
+},
+{
+"id": "grimm-iron-john",
+"title": "Iron John",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 3221
+},
+{
+"id": "grimm-the-three-black-princesses",
+"title": "The Three Black Princesses",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 710
+},
+{
+"id": "grimm-knoist-and-his-three-sons",
+"title": "Knoist and his Three Sons",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 152
+},
+{
+"id": "grimm-the-maid-of-brakel",
+"title": "The Maid of Brakel",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 133
+},
+{
+"id": "grimm-domestic-servants",
+"title": "Domestic Servants",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 147
+},
+{
+"id": "grimm-the-lambkin-and-the-little-fish",
+"title": "The Lambkin and the Little Fish",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 640
+},
+{
+"id": "grimm-simeli-mountain",
+"title": "Simeli Mountain",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 851
+},
+{
+"id": "grimm-going-a-travelling",
+"title": "Going A-Travelling",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 424
+},
+{
+"id": "grimm-the-donkey",
+"title": "The Donkey",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 1296
+},
+{
+"id": "grimm-the-ungrateful-son",
+"title": "The Ungrateful Son",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 168
+},
+{
+"id": "grimm-the-turnip",
+"title": "The Turnip",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 1155
+},
+{
+"id": "grimm-the-old-man-made-young-again",
+"title": "The Old Man Made Young Again",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 543
+},
+{
+"id": "grimm-the-lords-animals-and-the-devils",
+"title": "The Lord’s Animals and the Devil’s",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 365
+},
+{
+"id": "grimm-the-beam",
+"title": "The Beam",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 282
+},
+{
+"id": "grimm-the-old-beggar-woman",
+"title": "The Old Beggar-Woman",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 164
+},
+{
+"id": "grimm-the-three-sluggards",
+"title": "The Three Sluggards",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 1341
+},
+{
+"id": "grimm-the-shepherd-boy",
+"title": "The Shepherd Boy",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 363
+},
+{
+"id": "grimm-the-star-money",
+"title": "The Star-Money",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 337
+},
+{
+"id": "grimm-the-stolen-farthings",
+"title": "The Stolen Farthings",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 350
+},
+{
+"id": "grimm-brides-on-their-trial",
+"title": "Brides On Their Trial",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 155
+},
+{
+"id": "grimm-odds-and-ends",
+"title": "Odds And Ends",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 205
+},
+{
+"id": "grimm-the-sparrow-and-his-four-children",
+"title": "The Sparrow And His Four Children",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 929
+},
+{
+"id": "grimm-the-story-of-schlauraffen-land",
+"title": "The Story of Schlauraffen Land",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 333
+},
+{
+"id": "grimm-the-ditmarsch-tale-of-wonders",
+"title": "The Ditmarsch Tale of Wonders",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 209
+},
+{
+"id": "grimm-a-riddling-tale",
+"title": "A Riddling Tale",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 131
+},
+{
+"id": "grimm-snow-white-and-rose-red",
+"title": "Snow-White and Rose-Red",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 2435
+},
+{
+"id": "grimm-the-wise-servant",
+"title": "The Wise Servant",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 252
+},
+{
+"id": "grimm-the-glass-coffin",
+"title": "The Glass Coffin",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 2372
+},
+{
+"id": "grimm-lazy-harry",
+"title": "Lazy Harry",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 996
+},
+{
+"id": "grimm-the-griffin",
+"title": "The Griffin",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 2807
+},
+{
+"id": "grimm-strong-hans",
+"title": "Strong Hans",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 2632
+},
+{
+"id": "grimm-the-peasant-in-heaven",
+"title": "The Peasant in Heaven",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 256
+},
+{
+"id": "grimm-lean-lisa",
+"title": "Lean Lisa",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 458
+},
+{
+"id": "grimm-the-hut-in-the-forest",
+"title": "The Hut in the Forest",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 1892
+},
+{
+"id": "grimm-sharing-joy-and-sorrow",
+"title": "Sharing Joy and Sorrow",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 377
+},
+{
+"id": "grimm-the-willow-wren",
+"title": "The Willow-Wren",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 1142
+},
+{
+"id": "grimm-the-sole",
+"title": "The Sole",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 240
+},
+{
+"id": "grimm-the-bittern-and-the-hoopoe",
+"title": "The Bittern and the Hoopoe",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 236
+},
+{
+"id": "grimm-the-owl",
+"title": "The Owl",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 840
+},
+{
+"id": "grimm-the-moon",
+"title": "The Moon",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 779
+},
+{
+"id": "grimm-the-duration-of-life",
+"title": "The Duration of Life",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 576
+},
+{
+"id": "grimm-deaths-messengers",
+"title": "Death’s Messengers",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 585
+},
+{
+"id": "grimm-master-pfriem-master-cobblers-awl",
+"title": "Master Pfriem (Master Cobbler’s Awl)",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 1439
+},
+{
+"id": "grimm-the-goose-girl-at-the-well",
+"title": "The Goose-Girl at the Well",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 3875
+},
+{
+"id": "grimm-eves-various-children",
+"title": "Eve’s Various Children",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 677
+},
+{
+"id": "grimm-the-nix-of-the-mill-pond",
+"title": "The Nix of the Mill-Pond",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 2125
+},
+{
+"id": "grimm-the-little-folks-presents",
+"title": "The Little Folks’ Presents",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 981
+},
+{
+"id": "grimm-the-giant-and-the-tailor",
+"title": "The Giant and the Tailor",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 726
+},
+{
+"id": "grimm-the-nail",
+"title": "The Nail",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 265
+},
+{
+"id": "grimm-the-poor-boy-in-the-grave",
+"title": "The Poor Boy in the Grave",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 1265
+},
+{
+"id": "grimm-the-true-sweethearts",
+"title": "The True Sweethearts",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 2665
+},
+{
+"id": "grimm-the-hare-and-the-hedgehog",
+"title": "The Hare and the Hedgehog",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 1360
+},
+{
+"id": "grimm-the-spindle-the-shuttle-and-the-needle",
+"title": "The Spindle, The Shuttle, and the Needle",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 1099
+},
+{
+"id": "grimm-the-peasant-and-the-devil",
+"title": "The Peasant and the Devil",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 376
+},
+{
+"id": "grimm-the-crumbs-on-the-table",
+"title": "The Crumbs on the Table",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 181
+},
+{
+"id": "grimm-the-sea-hare",
+"title": "The Sea-Hare",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 1310
+},
+{
+"id": "grimm-the-master-thief",
+"title": "The Master-Thief",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 3069
+},
+{
+"id": "grimm-the-drummer",
+"title": "The Drummer",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 3823
+},
+{
+"id": "grimm-the-ear-of-corn",
+"title": "The Ear of Corn",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 240
+},
+{
+"id": "grimm-the-grave-mound",
+"title": "The Grave-Mound",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 1483
+},
+{
+"id": "grimm-old-rinkrank",
+"title": "Old Rinkrank",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 764
+},
+{
+"id": "grimm-the-crystal-ball",
+"title": "The Crystal Ball",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 1079
+},
+{
+"id": "grimm-maid-maleen",
+"title": "Maid Maleen",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 1977
+},
+{
+"id": "grimm-the-boots-of-buffalo-leather",
+"title": "The Boots of Buffalo-Leather",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 1461
+},
+{
+"id": "grimm-the-golden-key",
+"title": "The Golden Key",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 186
+},
+{
+"id": "grimm-st-joseph-in-the-forest",
+"title": "St. Joseph in the Forest",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 1161
+},
+{
+"id": "grimm-the-twelve-apostles",
+"title": "The Twelve Apostles",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 405
+},
+{
+"id": "grimm-the-rose",
+"title": "The Rose",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 157
+},
+{
+"id": "grimm-poverty-and-humility-lead-to-heaven",
+"title": "Poverty and Humility Lead to Heaven",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 492
+},
+{
+"id": "grimm-gods-food",
+"title": "God’s Food",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 243
+},
+{
+"id": "grimm-the-three-green-twigs",
+"title": "The Three Green Twigs",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 964
+},
+{
+"id": "grimm-our-ladys-little-glass",
+"title": "Our Lady’s Little Glass",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 160
+},
+{
+"id": "grimm-the-aged-mother",
+"title": "The Aged Mother",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 341
+},
+{
+"id": "grimm-the-heavenly-wedding",
+"title": "The Heavenly Wedding",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 517
+},
+{
+"id": "grimm-the-hazel-branch",
+"title": "The Hazel-Branch",
+"author": "The Brothers Grimm",
+"shelf": "grimm",
+"parts": 1,
+"words": 204
+},
+{
+"id": "aesop-the-lion-and-the-mouse",
+"title": "The Lion And The Mouse",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 133
+},
+{
+"id": "aesop-the-wolf-and-the-lamb",
+"title": "The Wolf And The Lamb",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 146
+},
+{
+"id": "aesop-the-ass-and-the-grasshopper",
+"title": "The Ass And The Grasshopper",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 55
+},
+{
+"id": "aesop-the-wolf-and-the-crane",
+"title": "The Wolf and the Crane",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 94
+},
+{
+"id": "aesop-the-father-and-his-sons",
+"title": "The Father And His Sons",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 168
+},
+{
+"id": "aesop-the-bat-and-the-weasels",
+"title": "The Bat And The Weasels",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 113
+},
+{
+"id": "aesop-the-cock-and-the-jewel",
+"title": "The Cock and the Jewel",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 60
+},
+{
+"id": "aesop-the-swallow-and-the-crow",
+"title": "The Swallow and the Crow",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 44
+},
+{
+"id": "aesop-the-kingdom-of-the-lion",
+"title": "The Kingdom of the Lion",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 124
+},
+{
+"id": "aesop-the-traveler-and-his-dog",
+"title": "The Traveler and His Dog",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 68
+},
+{
+"id": "aesop-the-ants-and-the-grasshopper",
+"title": "The Ants and the Grasshopper",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 80
+},
+{
+"id": "aesop-the-hare-and-the-tortoise",
+"title": "The Hare and the Tortoise",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 134
+},
+{
+"id": "aesop-the-charcoal-burner-and-the-fuller",
+"title": "The Charcoal-Burner And The Fuller",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 73
+},
+{
+"id": "aesop-the-boy-hunting-locusts",
+"title": "The Boy Hunting Locusts",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 54
+},
+{
+"id": "aesop-the-fisherman-piping",
+"title": "The Fisherman Piping",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 108
+},
+{
+"id": "aesop-the-dog-and-the-shadow",
+"title": "The Dog and the Shadow",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 87
+},
+{
+"id": "aesop-hercules-and-the-wagoner",
+"title": "Hercules and the Wagoner",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 97
+},
+{
+"id": "aesop-the-mole-and-his-mother",
+"title": "The Mole and His Mother",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 75
+},
+{
+"id": "aesop-the-herdsman-and-the-lost-bull",
+"title": "The Herdsman and the Lost Bull",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 147
+},
+{
+"id": "aesop-the-fawn-and-his-mother",
+"title": "The Fawn and His Mother",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 93
+},
+{
+"id": "aesop-the-ass-the-fox-and-the-lion",
+"title": "The Ass, the Fox, and the Lion",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 108
+},
+{
+"id": "aesop-the-flies-and-the-honey-pot",
+"title": "The Flies and the Honey-Pot",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 78
+},
+{
+"id": "aesop-the-lioness",
+"title": "The Lioness",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 89
+},
+{
+"id": "aesop-the-farmer-and-the-snake",
+"title": "The Farmer and the Snake",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 72
+},
+{
+"id": "aesop-the-man-and-the-lion",
+"title": "The Man and the Lion",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 108
+},
+{
+"id": "aesop-the-pomegranate-apple-tree-and-bramble",
+"title": "The Pomegranate, Apple-Tree, and Bramble",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 49
+},
+{
+"id": "aesop-the-farmer-and-the-stork",
+"title": "The Farmer and the Stork",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 144
+},
+{
+"id": "aesop-the-mountain-in-labor",
+"title": "The Mountain in Labor",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 47
+},
+{
+"id": "aesop-the-bear-and-the-fox",
+"title": "The Bear and the Fox",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 62
+},
+{
+"id": "aesop-the-tortoise-and-the-eagle",
+"title": "The Tortoise and the Eagle",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 148
+},
+{
+"id": "aesop-the-fox-and-the-goat",
+"title": "The Fox and the Goat",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 227
+},
+{
+"id": "aesop-the-raven-and-the-swan",
+"title": "The Raven and the Swan",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 84
+},
+{
+"id": "aesop-the-thirsty-pigeon",
+"title": "The Thirsty Pigeon",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 65
+},
+{
+"id": "aesop-the-dog-in-the-manger",
+"title": "The Dog in the Manger",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 52
+},
+{
+"id": "aesop-the-oxen-and-the-axle-trees",
+"title": "The Oxen and the Axle-Trees",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 60
+},
+{
+"id": "aesop-the-farmer-and-the-cranes",
+"title": "The Farmer and the Cranes",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 122
+},
+{
+"id": "aesop-the-sick-lion",
+"title": "The Sick Lion",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 154
+},
+{
+"id": "aesop-the-bear-and-the-two-travelers",
+"title": "The Bear and the Two Travelers",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 145
+},
+{
+"id": "aesop-the-fox-who-had-lost-his-tail",
+"title": "The Fox Who Had Lost His Tail",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 118
+},
+{
+"id": "aesop-the-cat-and-the-cock",
+"title": "The Cat and the Cock",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 82
+},
+{
+"id": "aesop-the-wolf-in-sheeps-clothing",
+"title": "The Wolf in Sheep’s Clothing",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 93
+},
+{
+"id": "aesop-the-goat-and-the-goatherd",
+"title": "The Goat and the Goatherd",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 73
+},
+{
+"id": "aesop-the-boasting-traveler",
+"title": "The Boasting Traveler",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 115
+},
+{
+"id": "aesop-the-lion-in-love",
+"title": "The Lion in Love",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 107
+},
+{
+"id": "aesop-the-miser",
+"title": "The Miser",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 160
+},
+{
+"id": "aesop-the-porker-the-sheep-and-the-goat",
+"title": "The Porker, the Sheep, and the Goat",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 86
+},
+{
+"id": "aesop-the-boy-and-the-filberts",
+"title": "The Boy and the Filberts",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 88
+},
+{
+"id": "aesop-the-frogs-asking-for-a-king",
+"title": "The Frogs Asking for a King",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 177
+},
+{
+"id": "aesop-the-laborer-and-the-snake",
+"title": "The Laborer and the Snake",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 148
+},
+{
+"id": "aesop-the-lion-the-mouse-and-the-fox",
+"title": "The Lion, the Mouse, and the Fox",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 86
+},
+{
+"id": "aesop-the-horse-and-groom",
+"title": "The Horse and Groom",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 52
+},
+{
+"id": "aesop-the-ass-and-the-mule",
+"title": "The Ass and the Mule",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 182
+},
+{
+"id": "aesop-the-ass-and-the-lapdog",
+"title": "The Ass and the Lapdog",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 260
+},
+{
+"id": "aesop-the-oxen-and-the-butchers",
+"title": "The Oxen and the Butchers",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 124
+},
+{
+"id": "aesop-the-shepherds-boy-and-the-wolf",
+"title": "The Shepherd’s Boy and the Wolf",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 110
+},
+{
+"id": "aesop-the-boys-and-the-frogs",
+"title": "The Boys and the Frogs",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 53
+},
+{
+"id": "aesop-the-salt-merchant-and-his-ass",
+"title": "The Salt Merchant and His Ass",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 169
+},
+{
+"id": "aesop-the-mischievous-dog",
+"title": "The Mischievous Dog",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 120
+},
+{
+"id": "aesop-the-goatherd-and-the-wild-goats",
+"title": "The Goatherd and the Wild Goats",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 206
+},
+{
+"id": "aesop-the-man-and-his-two-sweethearts",
+"title": "The Man and His Two Sweethearts",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 116
+},
+{
+"id": "aesop-the-sick-stag",
+"title": "The Sick Stag",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 65
+},
+{
+"id": "aesop-the-boy-and-the-nettles",
+"title": "The Boy and the Nettles",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 71
+},
+{
+"id": "aesop-the-astronomer",
+"title": "The Astronomer",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 85
+},
+{
+"id": "aesop-the-wolves-and-the-sheep",
+"title": "The Wolves and the Sheep",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 84
+},
+{
+"id": "aesop-the-cat-and-the-birds",
+"title": "The Cat and the Birds",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 93
+},
+{
+"id": "aesop-the-vain-jackdaw",
+"title": "The Vain Jackdaw",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 141
+},
+{
+"id": "aesop-the-kid-and-the-wolf",
+"title": "The Kid and the Wolf",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 64
+},
+{
+"id": "aesop-the-old-woman-and-the-physician",
+"title": "The Old Woman and the Physician",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 241
+},
+{
+"id": "aesop-the-ox-and-the-frog",
+"title": "The Ox and the Frog",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 114
+},
+{
+"id": "aesop-the-farmer-and-his-sons",
+"title": "The Farmer and His Sons",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 85
+},
+{
+"id": "aesop-the-heifer-and-the-ox",
+"title": "The Heifer and the Ox",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 92
+},
+{
+"id": "aesop-the-fighting-cocks-and-the-eagle",
+"title": "The Fighting Cocks and the Eagle",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 86
+},
+{
+"id": "aesop-the-charger-and-the-miller",
+"title": "The Charger and the Miller",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 115
+},
+{
+"id": "aesop-the-fox-and-the-monkey",
+"title": "The Fox and the Monkey",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 124
+},
+{
+"id": "aesop-the-horse-and-his-rider",
+"title": "The Horse and His Rider",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 154
+},
+{
+"id": "aesop-the-belly-and-the-members",
+"title": "The Belly and the Members",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 70
+},
+{
+"id": "aesop-the-widow-and-her-little-maidens",
+"title": "The Widow and Her Little Maidens",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 86
+},
+{
+"id": "aesop-the-vine-and-the-goat",
+"title": "The Vine and the Goat",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 95
+},
+{
+"id": "aesop-jupiter-and-the-monkey",
+"title": "Jupiter and the Monkey",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 103
+},
+{
+"id": "aesop-the-hawk-the-kite-and-the-pigeons",
+"title": "The Hawk, the Kite, and the Pigeons",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 64
+},
+{
+"id": "aesop-the-dolphins-the-whales-and-the-sprat",
+"title": "The Dolphins, the Whales, and the Sprat",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 69
+},
+{
+"id": "aesop-the-swallow-the-serpent-and-the-court-of-justice",
+"title": "The Swallow, the Serpent, and the Court of Justice",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 78
+},
+{
+"id": "aesop-the-two-pots",
+"title": "The Two Pots",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 67
+},
+{
+"id": "aesop-the-shepherd-and-the-wolf",
+"title": "The Shepherd and the Wolf",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 60
+},
+{
+"id": "aesop-the-crab-and-its-mother",
+"title": "The Crab and Its Mother",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 68
+},
+{
+"id": "aesop-the-father-and-his-two-daughters",
+"title": "The Father and His Two Daughters",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 152
+},
+{
+"id": "aesop-the-thief-and-his-mother",
+"title": "The Thief and His Mother",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 171
+},
+{
+"id": "aesop-the-old-man-and-death",
+"title": "The Old Man and Death",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 80
+},
+{
+"id": "aesop-the-fir-tree-and-the-bramble",
+"title": "The Fir-Tree and the Bramble",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 70
+},
+{
+"id": "aesop-the-thiop",
+"title": "The Æthiop",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 67
+},
+{
+"id": "aesop-the-mouse-the-frog-and-the-hawk",
+"title": "The Mouse, the Frog, and the Hawk",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 180
+},
+{
+"id": "aesop-the-fisherman-and-his-nets",
+"title": "The Fisherman and His Nets",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 60
+},
+{
+"id": "aesop-the-wolf-and-the-sheep",
+"title": "The Wolf and the Sheep",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 86
+},
+{
+"id": "aesop-the-old-woman-and-the-wine-jar",
+"title": "The Old Woman and the Wine-Jar",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 76
+},
+{
+"id": "aesop-the-man-bitten-by-a-dog",
+"title": "The Man Bitten by a Dog",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 104
+},
+{
+"id": "aesop-the-huntsman-and-the-fisherman",
+"title": "The Huntsman and the Fisherman",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 118
+},
+{
+"id": "aesop-the-fox-and-the-crow",
+"title": "The Fox and the Crow",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 122
+},
+{
+"id": "aesop-the-widow-and-the-sheep",
+"title": "The Widow and the Sheep",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 104
+},
+{
+"id": "aesop-the-playful-ass",
+"title": "The Playful Ass",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 63
+},
+{
+"id": "aesop-the-stag-in-the-ox-stall",
+"title": "The Stag in the Ox-Stall",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 289
+},
+{
+"id": "aesop-the-two-dogs",
+"title": "The Two Dogs",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 122
+},
+{
+"id": "aesop-the-wild-ass-and-the-lion",
+"title": "The Wild Ass and the Lion",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 131
+},
+{
+"id": "aesop-the-lion-and-the-dolphin",
+"title": "The Lion and the Dolphin",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 151
+},
+{
+"id": "aesop-the-eagle-and-the-arrow",
+"title": "The Eagle and the Arrow",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 87
+},
+{
+"id": "aesop-the-sick-kite",
+"title": "The Sick Kite",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 78
+},
+{
+"id": "aesop-the-lion-and-the-boar",
+"title": "The Lion and the Boar",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 108
+},
+{
+"id": "aesop-the-mice-in-council",
+"title": "The Mice in Council",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 95
+},
+{
+"id": "aesop-the-one-eyed-doe",
+"title": "The One-Eyed Doe",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 122
+},
+{
+"id": "aesop-the-mice-and-the-weasels",
+"title": "The Mice and the Weasels",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 199
+},
+{
+"id": "aesop-the-shepherd-and-the-sea",
+"title": "The Shepherd and the Sea",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 105
+},
+{
+"id": "aesop-the-ass-the-cock-and-the-lion",
+"title": "The Ass, the Cock, and the Lion",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 105
+},
+{
+"id": "aesop-the-rivers-and-the-sea",
+"title": "The Rivers and the Sea",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 66
+},
+{
+"id": "aesop-the-wild-boar-and-the-fox",
+"title": "The Wild Boar and the Fox",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 76
+},
+{
+"id": "aesop-the-milk-woman-and-her-pail",
+"title": "The Milk-Woman and Her Pail",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 144
+},
+{
+"id": "aesop-the-bee-and-jupiter",
+"title": "The Bee and Jupiter",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 136
+},
+{
+"id": "aesop-the-wolf-and-the-housedog",
+"title": "The Wolf and the Housedog",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 68
+},
+{
+"id": "aesop-the-three-tradesmen",
+"title": "The Three Tradesmen",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 85
+},
+{
+"id": "aesop-the-ass-carrying-the-image",
+"title": "The Ass Carrying the Image",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 107
+},
+{
+"id": "aesop-the-master-and-his-dogs",
+"title": "The Master and His Dogs",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 94
+},
+{
+"id": "aesop-the-old-hound",
+"title": "The Old Hound",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 114
+},
+{
+"id": "aesop-the-two-travelers-and-the-axe",
+"title": "The Two Travelers and the Axe",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 104
+},
+{
+"id": "aesop-the-old-lion",
+"title": "The Old Lion",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 106
+},
+{
+"id": "aesop-the-wolf-and-the-shepherds",
+"title": "The Wolf and the Shepherds",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 37
+},
+{
+"id": "aesop-the-seaside-travelers",
+"title": "The Seaside Travelers",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 125
+},
+{
+"id": "aesop-the-ass-and-his-shadow",
+"title": "The Ass and His Shadow",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 134
+},
+{
+"id": "aesop-the-ass-and-his-masters",
+"title": "The Ass and His Masters",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 167
+},
+{
+"id": "aesop-mercury-and-the-sculptor",
+"title": "Mercury and the Sculptor",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 109
+},
+{
+"id": "aesop-the-fox-and-the-woodcutter",
+"title": "The Fox and the Woodcutter",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 181
+},
+{
+"id": "aesop-the-oak-and-the-reeds",
+"title": "The Oak and the Reeds",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 76
+},
+{
+"id": "aesop-the-lion-in-a-farmyard",
+"title": "The Lion in a Farmyard",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 125
+},
+{
+"id": "aesop-the-wolf-and-the-lion",
+"title": "The Wolf and the Lion",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 65
+},
+{
+"id": "aesop-the-birdcatcher-the-partridge-and-the-cock",
+"title": "The Birdcatcher, the Partridge, and the Cock",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 173
+},
+{
+"id": "aesop-the-ant-and-the-dove",
+"title": "The Ant and the Dove",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 111
+},
+{
+"id": "aesop-the-hares-and-the-frogs",
+"title": "The Hares and the Frogs",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 120
+},
+{
+"id": "aesop-the-monkey-and-the-fishermen",
+"title": "The Monkey and the Fishermen",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 108
+},
+{
+"id": "aesop-the-swan-and-the-goose",
+"title": "The Swan and the Goose",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 96
+},
+{
+"id": "aesop-the-doe-and-the-lion",
+"title": "The Doe and the Lion",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 74
+},
+{
+"id": "aesop-the-fisherman-and-the-little-fish",
+"title": "The Fisherman and the Little Fish",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 124
+},
+{
+"id": "aesop-the-hunter-and-the-woodman",
+"title": "The Hunter and the Woodman",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 94
+},
+{
+"id": "aesop-the-swollen-fox",
+"title": "The Swollen Fox",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 102
+},
+{
+"id": "aesop-the-two-frogs",
+"title": "The Two Frogs",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 104
+},
+{
+"id": "aesop-the-lamp",
+"title": "The Lamp",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 62
+},
+{
+"id": "aesop-the-camel-and-the-arab",
+"title": "The Camel and the Arab",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 49
+},
+{
+"id": "aesop-the-miller-his-son-and-their-ass",
+"title": "The Miller, His Son, and Their Ass",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 394
+},
+{
+"id": "aesop-the-cat-and-the-mice",
+"title": "The Cat and the Mice",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 105
+},
+{
+"id": "aesop-the-mouse-and-the-bull",
+"title": "The Mouse and the Bull",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 107
+},
+{
+"id": "aesop-the-dog-and-the-cook",
+"title": "The Dog and the Cook",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 208
+},
+{
+"id": "aesop-the-thieves-and-the-cock",
+"title": "The Thieves and the Cock",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 97
+},
+{
+"id": "aesop-the-dancing-monkeys",
+"title": "The Dancing Monkeys",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 123
+},
+{
+"id": "aesop-the-farmer-and-the-fox",
+"title": "The Farmer and the Fox",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 78
+},
+{
+"id": "aesop-the-traveler-and-fortune",
+"title": "The Traveler and Fortune",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 111
+},
+{
+"id": "aesop-the-seagull-and-the-kite",
+"title": "The Seagull and the Kite",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 58
+},
+{
+"id": "aesop-the-lion-the-bear-and-the-fox",
+"title": "The Lion, the Bear, and the Fox",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 131
+},
+{
+"id": "aesop-the-philosopher-the-ants-and-mercury",
+"title": "The Philosopher, the Ants, and Mercury",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 125
+},
+{
+"id": "aesop-the-peasant-and-the-eagle",
+"title": "The Peasant and the Eagle",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 101
+},
+{
+"id": "aesop-the-fox-and-the-leopard",
+"title": "The Fox and the Leopard",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 51
+},
+{
+"id": "aesop-the-lion-and-the-hare",
+"title": "The Lion and the Hare",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 97
+},
+{
+"id": "aesop-the-image-of-mercury-and-the-carpenter",
+"title": "The Image of Mercury and the Carpenter",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 113
+},
+{
+"id": "aesop-the-lion-the-fox-and-the-ass",
+"title": "The Lion, the Fox, and the Ass",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 158
+},
+{
+"id": "aesop-the-bull-and-the-goat",
+"title": "The Bull and the Goat",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 91
+},
+{
+"id": "aesop-the-bald-knight",
+"title": "The Bald Knight",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 74
+},
+{
+"id": "aesop-the-oaks-and-jupiter",
+"title": "The Oaks and Jupiter",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 84
+},
+{
+"id": "aesop-the-monkeys-and-their-mother",
+"title": "The Monkeys and Their Mother",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 79
+},
+{
+"id": "aesop-the-hare-and-the-hound",
+"title": "The Hare and the Hound",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 58
+},
+{
+"id": "aesop-the-shepherd-and-the-dog",
+"title": "The Shepherd and the Dog",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 45
+},
+{
+"id": "aesop-the-oak-and-the-woodcutters",
+"title": "The Oak and the Woodcutters",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 68
+},
+{
+"id": "aesop-the-wasp-and-the-snake",
+"title": "The Wasp and the Snake",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 64
+},
+{
+"id": "aesop-the-peacock-and-the-crane",
+"title": "The Peacock and the Crane",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 88
+},
+{
+"id": "aesop-the-hen-and-the-golden-eggs",
+"title": "The Hen and the Golden Eggs",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 83
+},
+{
+"id": "aesop-the-ass-and-the-frogs",
+"title": "The Ass and the Frogs",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 88
+},
+{
+"id": "aesop-the-crow-and-the-raven",
+"title": "The Crow and the Raven",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 120
+},
+{
+"id": "aesop-the-trees-and-the-axe",
+"title": "The Trees and the Axe",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 110
+},
+{
+"id": "aesop-the-wolves-and-the-sheepdogs",
+"title": "The Wolves and the Sheepdogs",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 135
+},
+{
+"id": "aesop-the-bull-the-lioness-and-the-wild-boar-hunter",
+"title": "The Bull, the Lioness, and the Wild-Boar Hunter",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 63
+},
+{
+"id": "aesop-the-bowman-and-lion",
+"title": "The Bowman and Lion",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 132
+},
+{
+"id": "aesop-the-camel",
+"title": "The Camel",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 73
+},
+{
+"id": "aesop-the-crab-and-the-fox",
+"title": "The Crab and the Fox",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 74
+},
+{
+"id": "aesop-the-ass-and-the-old-shepherd",
+"title": "The Ass and the Old Shepherd",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 98
+},
+{
+"id": "aesop-the-fox-and-the-hedgehog",
+"title": "The Fox and the Hedgehog",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 138
+},
+{
+"id": "aesop-the-woman-and-her-hen",
+"title": "The Woman and Her Hen",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 57
+},
+{
+"id": "aesop-the-kites-and-the-swans",
+"title": "The Kites and the Swans",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 58
+},
+{
+"id": "aesop-the-dog-and-the-hare",
+"title": "The Dog and the Hare",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 99
+},
+{
+"id": "aesop-the-hares-and-the-foxes",
+"title": "The Hares and the Foxes",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 44
+},
+{
+"id": "aesop-the-bull-and-the-calf",
+"title": "The Bull and the Calf",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 58
+},
+{
+"id": "aesop-the-stag-the-wolf-and-the-sheep",
+"title": "The Stag, the Wolf, and the Sheep",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 77
+},
+{
+"id": "aesop-the-eagle-the-cat-and-the-wild-sow",
+"title": "The Eagle, the Cat, and the Wild Sow",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 257
+},
+{
+"id": "aesop-the-wolf-and-the-fox",
+"title": "The Wolf and the Fox",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 108
+},
+{
+"id": "aesop-the-mule",
+"title": "The Mule",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 75
+},
+{
+"id": "aesop-the-prophet",
+"title": "The Prophet",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 84
+},
+{
+"id": "aesop-the-two-frogs-2",
+"title": "The Two Frogs",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 116
+},
+{
+"id": "aesop-the-serpent-and-the-eagle",
+"title": "The Serpent and the Eagle",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 93
+},
+{
+"id": "aesop-the-crow-and-the-pitcher",
+"title": "The Crow and the Pitcher",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 101
+},
+{
+"id": "aesop-the-thief-and-the-innkeeper",
+"title": "The Thief and the Innkeeper",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 310
+},
+{
+"id": "aesop-the-hart-and-the-vine",
+"title": "The Hart and the Vine",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 92
+},
+{
+"id": "aesop-the-gnat-and-the-lion",
+"title": "The Gnat and the Lion",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 179
+},
+{
+"id": "aesop-the-fox-and-the-grapes",
+"title": "The Fox and the Grapes",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 56
+},
+{
+"id": "aesop-the-walnut-tree",
+"title": "The Walnut-Tree",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 50
+},
+{
+"id": "aesop-the-kid-and-the-wolf-2",
+"title": "The Kid and the Wolf",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 107
+},
+{
+"id": "aesop-the-monkey-and-the-dolphin",
+"title": "The Monkey and the Dolphin",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 187
+},
+{
+"id": "aesop-the-horse-and-the-stag",
+"title": "The Horse and the Stag",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 104
+},
+{
+"id": "aesop-the-jackdaw-and-the-doves",
+"title": "The Jackdaw and the Doves",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 106
+},
+{
+"id": "aesop-the-fox-and-the-monkey-2",
+"title": "The Fox and the Monkey",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 83
+},
+{
+"id": "aesop-the-man-and-his-wife",
+"title": "The Man and His Wife",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 129
+},
+{
+"id": "aesop-the-man-the-horse-the-ox-and-the-dog",
+"title": "The Man, the Horse, the Ox, and the Dog",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 205
+},
+{
+"id": "aesop-the-thief-and-the-housedog",
+"title": "The Thief and the Housedog",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 94
+},
+{
+"id": "aesop-the-apes-and-the-two-travelers",
+"title": "The Apes and the Two Travelers",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 289
+},
+{
+"id": "aesop-the-fox-and-the-lion",
+"title": "The Fox and the Lion",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 81
+},
+{
+"id": "aesop-the-weasel-and-the-mice",
+"title": "The Weasel and the Mice",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 109
+},
+{
+"id": "aesop-the-boy-bathing",
+"title": "The Boy Bathing",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 59
+},
+{
+"id": "aesop-the-peacock-and-juno",
+"title": "The Peacock and Juno",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 131
+},
+{
+"id": "aesop-the-wolf-and-the-shepherd",
+"title": "The Wolf and the Shepherd",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 151
+},
+{
+"id": "aesop-the-hares-and-the-lions",
+"title": "The Hares and the Lions",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 34
+},
+{
+"id": "aesop-the-seller-of-images",
+"title": "The Seller of Images",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 104
+},
+{
+"id": "aesop-the-hawk-and-the-nightingale",
+"title": "The Hawk and the Nightingale",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 104
+},
+{
+"id": "aesop-the-lark-and-her-young-ones",
+"title": "The Lark and Her Young Ones",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 214
+},
+{
+"id": "aesop-the-dog-the-cock-and-the-fox",
+"title": "The Dog, the Cock, and the Fox",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 150
+},
+{
+"id": "aesop-the-geese-and-the-cranes",
+"title": "The Geese and the Cranes",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 46
+},
+{
+"id": "aesop-the-ass-and-the-wolf",
+"title": "The Ass and the Wolf",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 131
+},
+{
+"id": "aesop-the-goat-and-the-ass",
+"title": "The Goat and the Ass",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 107
+},
+{
+"id": "aesop-the-lion-and-the-bull",
+"title": "The Lion and the Bull",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 181
+},
+{
+"id": "aesop-the-fox-and-the-mask",
+"title": "The Fox and the Mask",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 48
+},
+{
+"id": "aesop-the-grasshopper-and-the-owl",
+"title": "The Grasshopper and the Owl",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 146
+},
+{
+"id": "aesop-the-fowler-and-the-viper",
+"title": "The Fowler and the Viper",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 94
+},
+{
+"id": "aesop-the-horse-and-the-ass",
+"title": "The Horse and the Ass",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 102
+},
+{
+"id": "aesop-the-lion-and-the-three-bulls",
+"title": "The Lion and the Three Bulls",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 64
+},
+{
+"id": "aesop-the-wolf-and-the-goat",
+"title": "The Wolf and the Goat",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 81
+},
+{
+"id": "aesop-the-fly-and-the-draught-mule",
+"title": "The Fly and the Draught-Mule",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 86
+},
+{
+"id": "aesop-the-fishermen",
+"title": "The Fishermen",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 126
+},
+{
+"id": "aesop-the-town-mouse-and-the-country-mouse",
+"title": "The Town Mouse and the Country Mouse",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 283
+},
+{
+"id": "aesop-the-wolf-the-fox-and-the-ape",
+"title": "The Wolf, the Fox, and the Ape",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 69
+},
+{
+"id": "aesop-the-wasps-the-partridges-and-the-farmer",
+"title": "The Wasps, the Partridges, and the Farmer",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 99
+},
+{
+"id": "aesop-the-brother-and-the-sister",
+"title": "The Brother and the Sister",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 167
+},
+{
+"id": "aesop-the-dogs-and-the-fox",
+"title": "The Dogs and the Fox",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 50
+},
+{
+"id": "aesop-the-blind-man-and-the-whelp",
+"title": "The Blind Man and the Whelp",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 87
+},
+{
+"id": "aesop-the-cobbler-turned-doctor",
+"title": "The Cobbler Turned Doctor",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 177
+},
+{
+"id": "aesop-the-wolf-and-the-horse",
+"title": "The Wolf and the Horse",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 92
+},
+{
+"id": "aesop-the-two-men-who-were-enemies",
+"title": "The Two Men Who Were Enemies",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 102
+},
+{
+"id": "aesop-the-gamecocks-and-the-partridge",
+"title": "The Gamecocks and the Partridge",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 118
+},
+{
+"id": "aesop-the-fox-and-the-lion-2",
+"title": "The Fox and the Lion",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 36
+},
+{
+"id": "aesop-the-quack-frog",
+"title": "The Quack Frog",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 63
+},
+{
+"id": "aesop-the-lion-the-wolf-and-the-fox",
+"title": "The Lion, the Wolf, and the Fox",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 190
+},
+{
+"id": "aesop-the-dogs-house",
+"title": "The Dog’s House",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 73
+},
+{
+"id": "aesop-the-north-wind-and-the-sun",
+"title": "The North Wind and the Sun",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 128
+},
+{
+"id": "aesop-the-crow-and-mercury",
+"title": "The Crow and Mercury",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 78
+},
+{
+"id": "aesop-the-fox-and-the-crane",
+"title": "The Fox and the Crane",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 114
+},
+{
+"id": "aesop-the-wolf-and-the-lion-2",
+"title": "The Wolf and the Lion",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 91
+},
+{
+"id": "aesop-the-birds-the-beasts-and-the-bat",
+"title": "The Birds, the Beasts, and the Bat",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 76
+},
+{
+"id": "aesop-the-spendthrift-and-the-swallow",
+"title": "The Spendthrift and the Swallow",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 102
+},
+{
+"id": "aesop-the-trumpeter-taken-prisoner",
+"title": "The Trumpeter Taken Prisoner",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 84
+},
+{
+"id": "aesop-the-owl-and-the-birds",
+"title": "The Owl and the Birds",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 187
+},
+{
+"id": "aesop-the-goods-and-the-ills",
+"title": "The Goods and the Ills",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 177
+},
+{
+"id": "aesop-the-ass-in-the-lions-skin",
+"title": "The Ass in the Lion’s Skin",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 67
+},
+{
+"id": "aesop-the-sparrow-and-the-hare",
+"title": "The Sparrow and the Hare",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 82
+},
+{
+"id": "aesop-the-flea-and-the-ox",
+"title": "The Flea and the Ox",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 99
+},
+{
+"id": "aesop-the-ass-and-his-purchaser",
+"title": "The Ass and His Purchaser",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 131
+},
+{
+"id": "aesop-the-dove-and-the-crow",
+"title": "The Dove and the Crow",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 54
+},
+{
+"id": "aesop-the-man-and-the-satyr",
+"title": "The Man and the Satyr",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 140
+},
+{
+"id": "aesop-jupiter-neptune-minerva-and-momus",
+"title": "Jupiter, Neptune, Minerva, and Momus",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 184
+},
+{
+"id": "aesop-the-eagle-and-the-jackdaw",
+"title": "The Eagle and the Jackdaw",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 155
+},
+{
+"id": "aesop-the-eagle-and-the-fox",
+"title": "The Eagle and the Fox",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 192
+},
+{
+"id": "aesop-the-two-bags",
+"title": "The Two Bags",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 60
+},
+{
+"id": "aesop-the-bitch-and-her-whelps",
+"title": "The Bitch and Her Whelps",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 74
+},
+{
+"id": "aesop-the-stag-at-the-pool",
+"title": "The Stag at the Pool",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 153
+},
+{
+"id": "aesop-the-lark-burying-her-father",
+"title": "The Lark Burying Her Father",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 79
+},
+{
+"id": "aesop-the-gnat-and-the-bull",
+"title": "The Gnat and the Bull",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 77
+},
+{
+"id": "aesop-the-monkey-and-the-camel",
+"title": "The Monkey and the Camel",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 97
+},
+{
+"id": "aesop-the-dogs-and-the-hides",
+"title": "The Dogs and the Hides",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 45
+},
+{
+"id": "aesop-the-jackdaw-and-the-fox",
+"title": "The Jackdaw and the Fox",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 70
+},
+{
+"id": "aesop-mercury-and-the-workmen",
+"title": "Mercury and the Workmen",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 298
+},
+{
+"id": "aesop-the-peasant-and-the-apple-tree",
+"title": "The Peasant and the Apple-Tree",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 133
+},
+{
+"id": "aesop-the-two-soldiers-and-the-robber",
+"title": "The Two Soldiers and the Robber",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 153
+},
+{
+"id": "aesop-the-shepherd-and-the-sheep",
+"title": "The Shepherd and the Sheep",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 82
+},
+{
+"id": "aesop-the-trees-under-the-protection-of-the-gods",
+"title": "The Trees Under the Protection of the Gods",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 110
+},
+{
+"id": "aesop-the-flea-and-the-wrestler",
+"title": "The Flea and the Wrestler",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 58
+},
+{
+"id": "aesop-the-lion-and-the-fox",
+"title": "The Lion and the Fox",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 98
+},
+{
+"id": "aesop-truth-and-the-traveler",
+"title": "Truth and the Traveler",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 63
+},
+{
+"id": "aesop-the-manslayer",
+"title": "The Manslayer",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 82
+},
+{
+"id": "aesop-the-lion-and-the-eagle",
+"title": "The Lion and the Eagle",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 66
+},
+{
+"id": "aesop-the-ass-and-his-driver",
+"title": "The Ass and His Driver",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 62
+},
+{
+"id": "aesop-the-thrush-and-the-fowler",
+"title": "The Thrush and the Fowler",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 67
+},
+{
+"id": "aesop-the-mother-and-the-wolf",
+"title": "The Mother and the Wolf",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 133
+},
+{
+"id": "aesop-the-hen-and-the-swallow",
+"title": "The Hen and the Swallow",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 48
+},
+{
+"id": "aesop-the-rose-and-the-amaranth",
+"title": "The Rose and the Amaranth",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 80
+},
+{
+"id": "aesop-the-travelers-and-the-plane-tree",
+"title": "The Travelers and the Plane-Tree",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 92
+},
+{
+"id": "aesop-the-ass-and-the-horse",
+"title": "The Ass and the Horse",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 93
+},
+{
+"id": "aesop-the-crow-and-the-sheep",
+"title": "The Crow and the Sheep",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 85
+},
+{
+"id": "aesop-the-fox-and-the-bramble",
+"title": "The Fox and the Bramble",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 81
+},
+{
+"id": "aesop-the-ass-and-the-charger",
+"title": "The Ass and the Charger",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 78
+},
+{
+"id": "aesop-the-lion-jupiter-and-the-elephant",
+"title": "The Lion, Jupiter, and the Elephant",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 251
+},
+{
+"id": "aesop-the-dog-and-the-oyster",
+"title": "The Dog and the Oyster",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 69
+},
+{
+"id": "aesop-the-mules-and-the-robbers",
+"title": "The Mules and the Robbers",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 133
+},
+{
+"id": "aesop-the-lamb-and-the-wolf",
+"title": "The Lamb and the Wolf",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 56
+},
+{
+"id": "aesop-the-partridge-and-the-fowler",
+"title": "The Partridge and the Fowler",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 70
+},
+{
+"id": "aesop-the-flea-and-the-man",
+"title": "The Flea and the Man",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 83
+},
+{
+"id": "aesop-the-rich-man-and-the-tanner",
+"title": "The Rich Man and the Tanner",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 71
+},
+{
+"id": "aesop-the-viper-and-the-file",
+"title": "The Viper and the File",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 72
+},
+{
+"id": "aesop-the-lion-and-the-shepherd",
+"title": "The Lion and the Shepherd",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 156
+},
+{
+"id": "aesop-the-camel-and-jupiter",
+"title": "The Camel and Jupiter",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 71
+},
+{
+"id": "aesop-the-panther-and-the-shepherds",
+"title": "The Panther and the Shepherds",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 180
+},
+{
+"id": "aesop-the-eagle-and-the-kite",
+"title": "The Eagle and the Kite",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 181
+},
+{
+"id": "aesop-the-eagle-and-his-captor",
+"title": "The Eagle and His Captor",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 98
+},
+{
+"id": "aesop-the-kings-son-and-the-painted-lion",
+"title": "The King’s Son and the Painted Lion",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 205
+},
+{
+"id": "aesop-the-cat-and-venus",
+"title": "The Cat and Venus",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 124
+},
+{
+"id": "aesop-the-eagle-and-the-beetle",
+"title": "The Eagle and the Beetle",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 126
+},
+{
+"id": "aesop-the-she-goats-and-their-beards",
+"title": "The She-Goats and Their Beards",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 74
+},
+{
+"id": "aesop-the-bald-man-and-the-fly",
+"title": "The Bald Man and the Fly",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 101
+},
+{
+"id": "aesop-the-shipwrecked-man-and-the-sea",
+"title": "The Shipwrecked Man and the Sea",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 109
+},
+{
+"id": "aesop-the-buffoon-and-the-countryman",
+"title": "The Buffoon and the Countryman",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 385
+},
+{
+"id": "aesop-the-crow-and-the-serpent",
+"title": "The Crow and the Serpent",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 59
+},
+{
+"id": "aesop-the-hunter-and-the-horseman",
+"title": "The Hunter and the Horseman",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 103
+},
+{
+"id": "aesop-the-olive-tree-and-the-fig-tree",
+"title": "The Olive-Tree and the Fig-Tree",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 80
+},
+{
+"id": "aesop-the-frogs-complaint-against-the-sun",
+"title": "The Frogs’ Complaint Against the Sun",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 76
+},
+{
+"id": "aesop-the-brazier-and-his-dog",
+"title": "The Brazier and His Dog",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 139
+},
+{
+"id": "aesop-footnotes",
+"title": "Footnotes",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 987
+},
+{
+"id": "aesop-index",
+"title": "Index",
+"author": "Aesop",
+"shelf": "aesop",
+"parts": 1,
+"words": 1552
+},
+{
+"id": "myth-the-gorgons-head",
+"title": "The Gorgon's Head",
+"author": "Nathaniel Hawthorne",
+"shelf": "myths",
+"parts": 1,
+"words": 8310
+},
+{
+"id": "myth-the-golden-touch",
+"title": "The Golden Touch",
+"author": "Nathaniel Hawthorne",
+"shelf": "myths",
+"parts": 1,
+"words": 5852
+},
+{
+"id": "myth-the-paradise-of-children",
+"title": "The Paradise of Children",
+"author": "Nathaniel Hawthorne",
+"shelf": "myths",
+"parts": 1,
+"words": 5681
+},
+{
+"id": "myth-the-three-golden-apples",
+"title": "The Three Golden Apples",
+"author": "Nathaniel Hawthorne",
+"shelf": "myths",
+"parts": 1,
+"words": 7103
+},
+{
+"id": "myth-the-miraculous-pitcher",
+"title": "The Miraculous Pitcher",
+"author": "Nathaniel Hawthorne",
+"shelf": "myths",
+"parts": 1,
+"words": 6624
+},
+{
+"id": "myth-the-chimaera",
+"title": "The Chimaera",
+"author": "Nathaniel Hawthorne",
+"shelf": "myths",
+"parts": 1,
+"words": 7945
+},
+{
+"id": "myth-the-minotaur",
+"title": "The Minotaur",
+"author": "Nathaniel Hawthorne",
+"shelf": "myths",
+"parts": 1,
+"words": 10245
+},
+{
+"id": "myth-the-pygmies",
+"title": "The Pygmies",
+"author": "Nathaniel Hawthorne",
+"shelf": "myths",
+"parts": 1,
+"words": 7184
+},
+{
+"id": "myth-the-dragons-teeth",
+"title": "The Dragon's Teeth",
+"author": "Nathaniel Hawthorne",
+"shelf": "myths",
+"parts": 1,
+"words": 10577
+},
+{
+"id": "myth-circes-palace",
+"title": "Circe's Palace",
+"author": "Nathaniel Hawthorne",
+"shelf": "myths",
+"parts": 1,
+"words": 10562
+},
+{
+"id": "myth-the-pomegranate-seeds",
+"title": "The Pomegranate Seeds",
+"author": "Nathaniel Hawthorne",
+"shelf": "myths",
+"parts": 1,
+"words": 11573
+},
+{
+"id": "myth-the-golden-fleece",
+"title": "The Golden Fleece",
+"author": "Nathaniel Hawthorne",
+"shelf": "myths",
+"parts": 1,
+"words": 13057
+},
+{
+"id": "myth-perseus",
+"title": "Perseus",
+"author": "Charles Kingsley",
+"shelf": "myths",
+"parts": 5,
+"words": 12046
+},
+{
+"id": "myth-the-argonauts",
+"title": "The Argonauts",
+"author": "Charles Kingsley",
+"shelf": "myths",
+"parts": 6,
+"words": 22305
+},
+{
+"id": "myth-theseus",
+"title": "Theseus",
+"author": "Charles Kingsley",
+"shelf": "myths",
+"parts": 4,
+"words": 11014
+}
+]

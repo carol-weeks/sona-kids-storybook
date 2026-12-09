@@ -1,0 +1,31 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Quiz questions for fables that are too short for made-up questions. Written for this app.
+# A line: question | the right answer | wrong answer | wrong answer | wrong answer
+
+# aesop-the-belly-and-the-members
+Why are the Members of the Body angry with the Belly? | They think the Belly does nothing but rest | The Belly is too loud | The Belly took their food | The Belly is too small
+What happens when the Members stop helping the Belly? | The whole Body becomes weak | The Belly gets bigger | The Members get stronger | Nothing changes
+
+# aesop-the-dolphins-the-whales-and-the-sprat
+Who are fighting a war in the sea? | The Dolphins and the Whales | The Sharks and the Crabs | The Fish and the Birds | The Sprats and the Seals
+What does the little Sprat offer to do? | Be the umpire and make peace | Join the fight | Hide the Whales | Call the fishermen
+
+# aesop-the-prophet
+What does the Wizard do in the marketplace? | Tells people their fortunes | Sells fish | Sings songs | Bakes bread
+What does his neighbor laugh at him for? | He could not foresee his own house being robbed | He was late | He lost his hat | He told a lie about the weather
+
+# aesop-the-hares-and-the-lions
+What do the Hares argue for? | That all should be equal | That they should be kings | That Lions should leave | That there should be more grass
+What do the Lions say the Hares' words are missing? | Claws and teeth | Kindness | Long ears | A loud voice
+
+# aesop-the-geese-and-the-cranes
+Who comes to catch the birds in the meadow? | A birdcatcher with nets | A fox | A farmer's dog | A hawk
+Why are the Geese caught and the Cranes not? | The Geese are slower and heavier | The Geese were asleep | The Cranes hid in the grass | The Cranes were not hungry
+
+# aesop-the-goods-and-the-ills
+Who drives the Goods away from the earth? | The Ills | Jupiter | The Winds | Mankind
+Where do the Goods go to ask for help? | To heaven, to Jupiter | To the sea | To the king | Under the ground
+
+# aesop-the-partridge-and-the-fowler
+What does the Partridge promise if the Fowler lets him live? | To bring many other Partridges to the Fowler | To sing for him every day | To lay golden eggs | To fly far away
+Why does the Fowler decide not to spare the Partridge? | He would betray his friends and family | He is too hungry | The Partridge bit him | The Partridge told a lie

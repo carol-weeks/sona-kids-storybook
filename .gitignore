@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+result
+result-*
+.direnv/
+/windows/build/
+/windows/cache/
+/mobile/android/build/
+/mobile/android/release.keystore
+/mobile/www/books/
+/mobile/www/content.js
