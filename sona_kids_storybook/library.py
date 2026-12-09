@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (C) 2026  Sona Kids Education 2 contributors
+# Copyright (C) 2026  Sona Kids Storybook contributors
 """The books, shelves and quizzes. Made by tools/build_library.py and
 tools/build_quizzes.py; the same data is used by the phone and Windows apps."""
 

@@ -1,5 +1,5 @@
 /*
- * Sona Kids Education 2 for Android. Shows the app (assets/www) in a WebView and connects it
+ * Sona Kids Storybook for Android. Shows the app (assets/www) in a WebView and connects it
  * to Android: TalkBack announcements, the phone's text-to-speech voice, keeping the screen
  * on, and the Back button.
  * Copyright (C) 2026 carol. GNU GPL v3 or later.

@@ -1,5 +1,5 @@
-# Sona Kids Education 2 - a library of children's books with reading quizzes, for blind and sighted readers.
-# Copyright (C) 2026  Sona Kids Education 2 contributors
+# Sona Kids Storybook - a library of children's books with reading quizzes, for blind and sighted readers.
+# Copyright (C) 2026  Sona Kids Storybook contributors
 #
 # This program is free software: you can redistribute it and/or modify
 # it under the terms of the GNU General Public License as published by

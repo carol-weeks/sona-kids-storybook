@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (C) 2026  Sona Kids Education 2 contributors
+# Copyright (C) 2026  Sona Kids Storybook contributors
 """Built-in speech output using speech-dispatcher or espeak-ng.
 
 Screen readers share speech-dispatcher with us, so we must only ever cancel
@@ -158,7 +158,7 @@ class _Dispatcher:
             self.sock.settimeout(1.0)
             self.sock.connect(path)
             self.reader = self.sock.makefile("rb")
-            self.command("SET SELF CLIENT_NAME user:sona-kids-education-2:main")
+            self.command("SET SELF CLIENT_NAME user:sona-kids-storybook:main")
             if voice:
                 module, name = voice.split("|", 1)
                 try:

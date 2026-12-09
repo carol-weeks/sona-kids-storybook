@@ -1,10 +1,10 @@
 [Desktop Entry]
 Type=Application
-Name=Sona Kids Education 2
+Name=Sona Kids Storybook
 GenericName=Children's Library
 Comment=Children's books to read and hear, with reading quizzes, for blind and sighted children
-Exec=sona-kids-education-2
-Icon=org.sona.KidsEducation2
+Exec=sona-kids-storybook
+Icon=org.sona.KidsStorybook
 Terminal=false
 Categories=Education;
 Keywords=kids;children;books;reading;stories;fairy tales;fables;myths;quiz;accessible;blind;

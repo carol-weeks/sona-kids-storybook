@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (C) 2026  Sona Kids Education 2 contributors
-"""Sona Kids Education 2: a library of children's books to read and hear,
+# Copyright (C) 2026  Sona Kids Storybook contributors
+"""Sona Kids Storybook: a library of children's books to read and hear,
 with reading quizzes. Every page puts the focus on something useful, every
 message is shown on screen and also spoken or sent to the screen reader."""
 
@@ -19,8 +19,8 @@ from .common import (Progress, Settings, announce, body_label, heading,
 from .library import ELSEWHERE, SHELF, SHELVES, Library, points_text
 from .speech import Speaker, list_voices
 
-APP_ID = "org.sona.KidsEducation2"
-NAME = "Sona Kids Education 2"
+APP_ID = "org.sona.KidsStorybook"
+NAME = "Sona Kids Storybook"
 PASS = 60  # percent, as in the reading program at school
 
 HELP = ("Keyboard help. Tab and Shift Tab move between controls. Enter presses "
@@ -740,6 +740,6 @@ class Application(Gtk.Application):
 
 
 def main():
-    GLib.set_prgname("sona-kids-education-2")
+    GLib.set_prgname("sona-kids-storybook")
     GLib.set_application_name(NAME)
     return Application().run(sys.argv)

@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (C) 2026  Sona Kids Education 2 contributors
+# Copyright (C) 2026  Sona Kids Storybook contributors
 """Saving, settings, progress, and small accessible widget helpers."""
 
 import json
@@ -14,7 +14,7 @@ from gi.repository import Atk, GLib, Gtk  # noqa: E402
 
 
 def data_dir():
-    path = os.path.join(GLib.get_user_data_dir(), "sona-kids-education-2")
+    path = os.path.join(GLib.get_user_data_dir(), "sona-kids-storybook")
     os.makedirs(path, exist_ok=True)
     return path
 
