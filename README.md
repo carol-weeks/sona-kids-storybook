@@ -71,6 +71,16 @@ Get these from the Releases page on GitHub:
   warn you: choose More info, then Run anyway. `SonaKidsEducation2-Windows.zip` needs no
   installing: unpack it and start `SonaKidsEducation2.exe`.
 
+To build them on NixOS:
+
+```bash
+cd mobile/android && nix-shell sdk.nix --run ./build.sh
+nix-shell -p curl unzip zip nsis librsvg imagemagick python3 --run windows/build.sh
+```
+
+The Android app is signed with `mobile/android/release.keystore`, which is not in git.
+Keep it safe: phones only accept updates signed with the same key.
+
 ## Making the library again
 
 The books come from Project Gutenberg. Put the plain text files in a folder as
