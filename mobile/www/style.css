@@ -1,0 +1,31 @@
+:root{--bg:#fff;--fg:#1a1024;--btn:#1b4f9c;--bt:#fff;--line:#1b4f9c;--focus:#b34700}
+body.dark{--bg:#000;--fg:#fff;--btn:#1a1a1a;--bt:#fff;--line:#ff0;--focus:#0ff}
+body.light{--bg:#fff;--fg:#000;--btn:#fff;--bt:#000;--line:#000;--focus:#00f}
+body.yellow{--bg:#000;--fg:#ff0;--btn:#000;--bt:#ff0;--line:#ff0;--focus:#fff}
+*{box-sizing:border-box}
+html{font-size:125%}html.large{font-size:165%}html.xlarge{font-size:215%}
+body{margin:0 auto;padding:.7rem;max-width:60rem;background:var(--bg);color:var(--fg);font:1rem/1.5 sans-serif;overflow-wrap:anywhere}
+h1{font-size:1.4em;margin:.3em 0}h2{font-size:1.15em;margin:.6em 0 .2em}
+button,select,input[type=text],input[type=password]{font:inherit;min-height:3rem;width:100%;margin:.25rem 0;padding:.4rem .6rem;border-radius:10px;border:2px solid var(--line)}
+button{background:var(--btn);color:var(--bt);font-weight:bold;text-align:left;cursor:pointer}
+select,input{background:var(--bg);color:var(--fg)}
+button small{display:block;font-weight:normal}
+fieldset{border:2px solid var(--line);border-radius:10px;margin:.5rem 0}
+legend{font-weight:bold}
+label{display:block}label.opt{min-height:3rem;padding:.5rem .2rem}
+input[type=radio],input[type=checkbox]{width:1.5rem;height:1.5rem;vertical-align:middle;margin-right:.5rem;accent-color:var(--line)}
+:focus-visible,h1:focus{outline:4px solid var(--focus);outline-offset:2px}
+p{white-space:pre-line}
+#status{position:sticky;bottom:0;background:var(--bg);border:2px solid var(--line);border-radius:10px;padding:.5rem;margin:.6rem 0;font-weight:bold}
+#status:empty{display:none}
+@media(forced-colors:active){button,fieldset{border:2px solid ButtonText}}
+summary{font-weight:bold;min-height:3rem;padding:.6rem;border:2px solid var(--line);border-radius:10px;margin:.25rem 0}
+.pic{display:block;width:100%;height:13rem;background:#fff;border-radius:10px;border:2px solid var(--line)}
+button .pic{height:8rem}
+.big{font-size:1.4em;min-height:5rem;text-align:center}
+.story{border:2px solid var(--line);border-radius:10px;padding:.4rem .8rem;margin:.5rem 0}
+.story p{white-space:normal;margin:.6em 0}
+.story p.now{background:#ffe066;color:#000;font-weight:bold;outline:2px solid #000}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:.5rem}
+@media(max-width:40rem){.row{grid-template-columns:1fr}}
+.right{font-weight:bold}
