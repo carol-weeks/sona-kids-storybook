@@ -16,12 +16,12 @@ let
   pythonEnv = python3.withPackages (ps: [ ps.pygobject3 ps.pycairo ]);
 in
 stdenv.mkDerivation {
-  pname = "sona-kids-education-2";
+  pname = "sona-kids-storybook";
   version = "1.0.0";
 
   src = lib.fileset.toSource {
     root = ./.;
-    fileset = lib.fileset.unions [ ./sona_kids_education_2 ./data ./README.md ./LICENSE ];
+    fileset = lib.fileset.unions [ ./sona_kids_storybook ./data ./README.md ./LICENSE ];
   };
 
   nativeBuildInputs = [ wrapGAppsHook3 gobject-introspection ];
@@ -39,22 +39,22 @@ stdenv.mkDerivation {
   installPhase = ''
     runHook preInstall
 
-    mkdir -p $out/share/sona-kids-education-2 $out/bin \
-             $out/share/applications $out/share/doc/sona-kids-education-2
-    cp -r sona_kids_education_2 $out/share/sona-kids-education-2/
-    install -Dm644 data/org.sona.KidsEducation2.desktop \
-      $out/share/applications/org.sona.KidsEducation2.desktop
-    install -Dm644 data/org.sona.KidsEducation2.svg \
-      $out/share/icons/hicolor/scalable/apps/org.sona.KidsEducation2.svg
-    install -Dm644 README.md $out/share/doc/sona-kids-education-2/README.md
-    install -Dm644 LICENSE $out/share/doc/sona-kids-education-2/LICENSE
+    mkdir -p $out/share/sona-kids-storybook $out/bin \
+             $out/share/applications $out/share/doc/sona-kids-storybook
+    cp -r sona_kids_storybook $out/share/sona-kids-storybook/
+    install -Dm644 data/org.sona.KidsStorybook.desktop \
+      $out/share/applications/org.sona.KidsStorybook.desktop
+    install -Dm644 data/org.sona.KidsStorybook.svg \
+      $out/share/icons/hicolor/scalable/apps/org.sona.KidsStorybook.svg
+    install -Dm644 README.md $out/share/doc/sona-kids-storybook/README.md
+    install -Dm644 LICENSE $out/share/doc/sona-kids-storybook/LICENSE
 
-    cat > $out/bin/sona-kids-education-2 <<EOF
+    cat > $out/bin/sona-kids-storybook <<EOF
     #!${stdenv.shell}
-    export PYTHONPATH=$out/share/sona-kids-education-2:\$PYTHONPATH
-    exec ${pythonEnv}/bin/python3 -m sona_kids_education_2 "\$@"
+    export PYTHONPATH=$out/share/sona-kids-storybook:\$PYTHONPATH
+    exec ${pythonEnv}/bin/python3 -m sona_kids_storybook "\$@"
     EOF
-    chmod +x $out/bin/sona-kids-education-2
+    chmod +x $out/bin/sona-kids-storybook
 
     runHook postInstall
   '';
@@ -68,6 +68,6 @@ stdenv.mkDerivation {
     description = "Children's books to read and hear, with reading quizzes, for blind and sighted children";
     license = licenses.gpl3Plus;
     platforms = platforms.linux;
-    mainProgram = "sona-kids-education-2";
+    mainProgram = "sona-kids-storybook";
   };
 }

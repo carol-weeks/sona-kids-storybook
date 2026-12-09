@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (C) 2026  Sona Kids Education 2 contributors
+# Copyright (C) 2026  Sona Kids Storybook contributors
 """Local learner profiles.
 
 Each learner has a folder with their own settings and progress. An optional

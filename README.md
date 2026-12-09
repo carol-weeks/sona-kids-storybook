@@ -1,4 +1,4 @@
-# Sona Kids Education 2
+# Sona Kids Storybook
 
 A library of children's books to read and hear, with reading quizzes, for blind and
 sighted children. For Linux (NixOS, GTK 3), Android and Windows.
@@ -57,7 +57,7 @@ is saved.
 ## Run or install on NixOS
 
 ```bash
-nix-build && ./result/bin/sona-kids-education-2   # or, with flakes: nix run .
+nix-build && ./result/bin/sona-kids-storybook   # or, with flakes: nix run .
 bash scripts/install.sh                            # install into your user profile
 ```
 
@@ -65,11 +65,11 @@ bash scripts/install.sh                            # install into your user prof
 
 Get these from the Releases page on GitHub:
 
-* **Android 8 or newer**: `SonaKidsEducation2.apk`. It needs no internet and asks for no
+* **Android 8 or newer**: `SonaKidsStorybook.apk`. It needs no internet and asks for no
   permissions.
-* **Windows 10 and 11**: `SonaKidsEducation2-Setup.exe`. It is not signed, so Windows may
-  warn you: choose More info, then Run anyway. `SonaKidsEducation2-Windows.zip` needs no
-  installing: unpack it and start `SonaKidsEducation2.exe`.
+* **Windows 10 and 11**: `SonaKidsStorybook-Setup.exe`. It is not signed, so Windows may
+  warn you: choose More info, then Run anyway. `SonaKidsStorybook-Windows.zip` needs no
+  installing: unpack it and start `SonaKidsStorybook.exe`.
 
 To build them on NixOS:
 
@@ -94,7 +94,7 @@ python3 -I tools/build_quizzes.py          # the quizzes
 
 ## License
 
-Sona Kids Education 2 is free software: you can redistribute it and/or modify it under the
+Sona Kids Storybook is free software: you can redistribute it and/or modify it under the
 terms of the GNU General Public License as published by the Free Software Foundation,
 either version 3 of the License, or (at your option) any later version. It comes with no
 warranty. See the LICENSE file. The texts of the books are in the public domain.

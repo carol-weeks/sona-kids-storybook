@@ -4,7 +4,7 @@
 books in the library, each right answer has a word that is in the book."""
 import json, os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
-PKG = os.path.join(HERE, "..", "sona_kids_education_2")
+PKG = os.path.join(HERE, "..", "sona_kids_storybook")
 STOP = set("a an the of and in on to with his her their its from for was is are he she they it at by be as that this what who out into over one two three".split())
 
 def load(path):

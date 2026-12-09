@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (C) 2026 Sona Kids Education 2 contributors
-"""Make sona_kids_education_2/library/quizzes.json from the question files
-in sona_kids_education_2/quizzes. Fables and tales without written questions
+# Copyright (C) 2026 Sona Kids Storybook contributors
+"""Make sona_kids_storybook/library/quizzes.json from the question files
+in sona_kids_storybook/quizzes. Fables and tales without written questions
 get questions made from their own words: the lesson of a fable, who and what
 is in the story, and how it begins. Wrong answers are always words that are
 not in the story at all, so there is only one right answer.
@@ -16,7 +16,7 @@ import random
 import re
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-PKG = os.path.join(HERE, "..", "sona_kids_education_2")
+PKG = os.path.join(HERE, "..", "sona_kids_storybook")
 LIB = os.path.join(PKG, "library")
 
 WHO = """fox wolf lion ass donkey dog cat mouse mice hare tortoise crow eagle bear

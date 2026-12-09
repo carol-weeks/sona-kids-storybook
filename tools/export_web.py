@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (C) 2026 Sona Kids Education 2 contributors
+# Copyright (C) 2026 Sona Kids Storybook contributors
 """Put the library into the Android and Windows app (mobile/www):
 content.js has the shelves, books and quizzes; books/<id>.js has the words
 of one book, loaded only when it is opened.
@@ -16,8 +16,8 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.join(HERE, "..")
 sys.path.insert(0, ROOT)
-from sona_kids_education_2 import __version__  # noqa: E402
-from sona_kids_education_2.library import ELSEWHERE, LIB, PAGE_SIZE, SHELVES, Library  # noqa: E402
+from sona_kids_storybook import __version__  # noqa: E402
+from sona_kids_storybook.library import ELSEWHERE, LIB, PAGE_SIZE, SHELVES, Library  # noqa: E402
 
 WWW = os.path.join(ROOT, "mobile", "www")
 

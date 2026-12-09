@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
-# Build Sona Kids Education 2 for Android: cd mobile/android && nix-shell sdk.nix --run ./build.sh
-# Makes build/SonaKidsEducation2.apk with the app from ../www, signed with release.keystore.
+# Build Sona Kids Storybook for Android: cd mobile/android && nix-shell sdk.nix --run ./build.sh
+# Makes build/SonaKidsStorybook.apk with the app from ../www, signed with release.keystore.
 # Keep release.keystore and its password file safe (they are not in git):
 # phones only accept updates signed with the same key.
 set -euo pipefail
@@ -28,9 +28,9 @@ if [ ! -f release.keystore ]; then
   chmod 600 release.keystore.password
   keytool -genkeypair -keystore release.keystore -storepass "$PASS" -keypass "$PASS" \
     -alias sonakidseducation2 -keyalg RSA -keysize 3072 -validity 10000 \
-    -dname "CN=Sona Kids Education 2" >/dev/null 2>&1
+    -dname "CN=Sona Kids Storybook" >/dev/null 2>&1
 fi
 "$BT/apksigner" sign --ks release.keystore --ks-key-alias sonakidseducation2 \
-  --ks-pass file:release.keystore.password --out build/SonaKidsEducation2.apk build/aligned.apk
-"$BT/apksigner" verify build/SonaKidsEducation2.apk
-echo "Built build/SonaKidsEducation2.apk"
+  --ks-pass file:release.keystore.password --out build/SonaKidsStorybook.apk build/aligned.apk
+"$BT/apksigner" verify build/SonaKidsStorybook.apk
+echo "Built build/SonaKidsStorybook.apk"

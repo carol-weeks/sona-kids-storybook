@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (C) 2026 Sona Kids Education 2 contributors
+# Copyright (C) 2026 Sona Kids Storybook contributors
 """Turn public domain books from Project Gutenberg into the app's library.
 
     python3 -I tools/build_library.py RAW_FOLDER
@@ -8,7 +8,7 @@
 RAW_FOLDER holds the plain text files, named <number>.txt, from
 https://www.gutenberg.org/cache/epub/<number>/pg<number>.txt
 The Project Gutenberg header, footer and name are removed; the texts are in
-the public domain in the United States. Writes sona_kids_education_2/library.
+the public domain in the United States. Writes sona_kids_storybook/library.
 """
 
 import json
@@ -17,7 +17,7 @@ import re
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-OUT = os.path.join(HERE, "..", "sona_kids_education_2", "library")
+OUT = os.path.join(HERE, "..", "sona_kids_storybook", "library")
 
 CHAP = r"^(?:chapter|chap\.)\s+([ivxlc]+|\d+|the last)\b\.?\s*(?P<t>.*)$"
 

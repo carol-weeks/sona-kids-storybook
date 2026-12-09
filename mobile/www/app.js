@@ -1,11 +1,11 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
-// Copyright (C) 2026 Sona Kids Education 2 contributors
-// Sona Kids Education 2 for Android and Windows: the same library, reader and
+// Copyright (C) 2026 Sona Kids Storybook contributors
+// Sona Kids Storybook for Android and Windows: the same library, reader and
 // quizzes as the Linux version.
 "use strict";
 const $ = id => document.getElementById(id);
 const native = window.AppNative || null;
-const NAME = "Sona Kids Education 2", PASS = 60;
+const NAME = "Sona Kids Storybook", PASS = 60;
 const BOOKS = Object.fromEntries(CONTENT.books.map(b => [b.id, b]));
 const SHELF = Object.fromEntries(CONTENT.shelves.map(s => [s[0], s]));
 
@@ -181,7 +181,7 @@ function home() {
   if (me.last && BOOKS[me.last]) { first = button("Keep reading: " + BOOKS[me.last].title, () => read(me.last)); kids.push(first); }
   for (const [k, n, d] of CONTENT.shelves) { const b = button(n, () => shelf(k), d); kids.push(b); first = first || b; }
   kids.push(button("My reading log", log, "Your quizzes and points"), button("Settings", settings, "Voices, reading, text size and colors"),
-    para(NAME + ", version " + CONTENT.version + ". Free software under the GNU GPL, version 3 or later. It comes with no warranty. The books in the app are in the public domain. Source code: github.com/carol-weeks/sona-kids-education-2"));
+    para(NAME + ", version " + CONTENT.version + ". Free software under the GNU GPL, version 3 or later. It comes with no warranty. The books in the app are in the public domain. Source code: github.com/carol-weeks/sona-kids-storybook"));
   page("Home", signIn, kids, who + " Choose a shelf.", first);
   $("main").lastElementChild.firstChild.textContent = "Sign out";
 }
