@@ -4518,5 +4518,32 @@
 "shelf": "myths",
 "parts": 4,
 "words": 11014
+},
+{
+"id": "a-childs-garden-of-verses",
+"title": "A Child's Garden of Verses",
+"author": "Robert Louis Stevenson",
+"shelf": "poems",
+"poem": true,
+"parts": 63,
+"words": 7563
+},
+{
+"id": "the-real-mother-goose",
+"title": "The Real Mother Goose",
+"author": "Mother Goose",
+"shelf": "poems",
+"poem": true,
+"parts": 303,
+"words": 12477
+},
+{
+"id": "nonsense-songs",
+"title": "Nonsense Songs and Stories",
+"author": "Edward Lear",
+"shelf": "poems",
+"poem": true,
+"parts": 37,
+"words": 14936
 }
 ]

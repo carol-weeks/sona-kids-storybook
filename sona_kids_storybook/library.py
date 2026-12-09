@@ -17,8 +17,10 @@ SHELVES = [
     ("grimm", "Grimm's Fairy Tales", "All 200 tales and 10 legends of the Brothers Grimm", True),
     ("aesop", "Aesop's Fables", "315 short fables, each with a lesson", True),
     ("myths", "Greek Myths", "Heroes, monsters and gods of ancient Greece", True),
+    ("poems", "Poems and Rhymes", "Stevenson, Mother Goose and Edward Lear, poem by poem", True),
     ("seuss", "Dr. Seuss Quizzes", "Read these books from a library, then take the quiz", False),
     ("littlebear", "Little Bear Quizzes", "Read these books from a library, then take the quiz", False),
+    ("silverstein", "Shel Silverstein Quizzes", "Read his poems and stories from a library, then take the quiz", False),
     ("franklin", "Franklin Quizzes", "Read these books from a library, then take the quiz", False),
     ("popular", "More Popular Book Quizzes", "Read these books from a library, then take the quiz", False),
 ]

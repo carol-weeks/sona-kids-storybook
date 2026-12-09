@@ -20,8 +20,10 @@ Full books, to read on screen or hear aloud. All of these are in the public doma
 * **Aesop's Fables**: all 315 fables in George Fyler Townsend's translation.
 * **Greek myths**: Nathaniel Hawthorne's A Wonder Book and Tanglewood Tales, and
   Charles Kingsley's The Heroes (Perseus, the Argonauts, and Theseus).
+* **Poems and rhymes**: Robert Louis Stevenson's A Child's Garden of Verses, The Real
+  Mother Goose, and Edward Lear's Nonsense Songs and Stories. Every poem keeps its lines.
 
-Quizzes only: books by Dr. Seuss, the Little Bear books, Franklin, and other popular
+Quizzes only: books by Dr. Seuss and Shel Silverstein, the Little Bear books, Franklin, and other popular
 children's books are still under copyright, so their words cannot be in the app. Read or
 hear them from a library, Bookshare, or a talking book library, and then take the quiz,
 just like the reading program many of us had at school. The quiz questions and the short
@@ -29,7 +31,7 @@ descriptions were written for this app.
 
 ## Quizzes and reading points
 
-Every book has a quiz: 659 quizzes and 1,751 questions. Each question has four answers and
+Every book has a quiz: 675 quizzes and 1,809 questions. Each question has four answers and
 one try, as at school. You pass with 60 percent. Each book is worth reading points, more
 for longer books, and you earn them by how many answers you get right. The questions for
 the best-known stories were written by hand; for the other fairy tales and fables they
