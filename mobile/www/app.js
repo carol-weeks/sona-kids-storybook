@@ -15,7 +15,7 @@ const store = {
   set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { tell("Could not save. The storage for this app may be full."); } }
 };
 const readerOn = () => !!(native && native.isScreenReaderOn && native.isScreenReaderOn());
-const newUser = () => ({ settings: { voice: "", reader: readerOn() ? "screen" : "computer", speech: null, rate: 1, size: "large", theme: "" }, quizzes: {}, unfinished: {}, marks: {}, last: null });
+const newUser = () => ({ settings: { voice: "", reader: readerOn() ? "screen" : "computer", speech: null, rate: 1, size: "large", theme: "" }, quizzes: {}, unfinished: {}, marks: {}, last: null, quizOff: [] });
 let users = store.get("users", []), user = null, me = newUser();
 function loadUser(name) {
   user = name;
@@ -23,6 +23,12 @@ function loadUser(name) {
   me = { ...d, ...s, settings: { ...d.settings, ...(s.settings || {}) } };
   if (name) store.set("last", name);
   applyLooks();
+}
+const quizOn = id => !(me.quizOff || []).includes(id);
+function setQuiz(id, on) {  // each quiz is optional: it can be turned off for a book
+  me.quizOff = (me.quizOff || []).filter(x => x !== id);
+  if (!on) me.quizOff.push(id);
+  save();
 }
 const save = () => { if (user) store.set("user:" + user, me); };
 function applyLooks() { document.body.className = me.settings.theme; document.documentElement.className = me.settings.size; }
@@ -211,7 +217,7 @@ function shelf(key, text) {
   fill();
   page(name, home, [para(desc + "."), label, found, list], found.textContent, text ? find : list.firstChild);
 }
-function bookPage(id, search) {
+function bookPage(id, search, focusSwitch) {
   const b = BOOKS[id], q = me.quizzes[id], back = () => shelf(b.shelf, search);
   const quizText = q ? "Your best quiz score: " + q.score + " of " + q.total + ", " + q.percent + " percent. " + (q.percent >= PASS ? "You passed!" : "Try again to pass.") + " You earned " + pts(q.points) + "."
     : "You have not taken the quiz yet. It is worth up to " + pts(b.points) + ".";
@@ -225,9 +231,14 @@ function bookPage(id, search) {
     else { first = button("Start reading", () => read(id, 0, 0)); kids.push(first); }
     if (b.parts > 1) kids.push(button("Chapters", () => chapters(id)));
   } else kids.push(para(b.desc), para(CONTENT.elsewhere));
-  const qb = button("Take the quiz", () => quiz(id), CONTENT.quizzes[id].length + " questions");
-  kids.push(para(quizText), qb);
-  page(b.title, back, kids, quizText, first || qb);
+  const on = quizOn(id), qb = on ? button("Take the quiz", () => quiz(id), CONTENT.quizzes[id].length + " questions") : null;
+  const box = el("input", { type: "checkbox", checked: on, onchange: e => { setQuiz(id, e.target.checked); bookPage(id, search, true); tell("Quiz turned " + (e.target.checked ? "on" : "off") + " for this book."); } });
+  const sw = el("label", { className: "opt" }, box, "Have a quiz for this book");
+  const said = on ? quizText : "The quiz is turned off for this book.";
+  kids.push(para(said));
+  if (qb) kids.push(qb);
+  kids.push(sw);
+  page(b.title, back, kids, said, focusSwitch ? box : (first || qb || box));
 }
 function chapters(id) {
   withBook(id, chs => {
@@ -244,7 +255,8 @@ function read(id, chapter, pageNo) {
     let p = Math.max(0, Math.min(pageNo === undefined ? m[1] : pageNo, chs[c][1].length - 1));
     const where = para(""), story = el("div", { className: "story", tabIndex: -1, role: "region", "aria-label": "Story text" });
     const readB = button("Read aloud", aloud, "Read the book aloud, page after page"), nextB = button("Next page", () => move(1)), prevB = button("Previous page", () => move(-1));
-    const quizB = button("Take the quiz", () => quiz(id));
+    const quizB = quizOn(id) ? button("Take the quiz", () => quiz(id)) : null;
+    const theEnd = t => { if (quizB) { tell(t + " Now you can take the quiz."); quizB.focus(); } else tell(t); };
     function show(say) {
       const [title, pages] = chs[c];
       head.textContent = title;
@@ -260,7 +272,7 @@ function read(id, chapter, pageNo) {
       hush(); readB.firstChild.textContent = "Read aloud";
       p += step;
       if (p >= chs[c][1].length) {
-        if (c + 1 >= chs.length) { p--; tell("This is the end of the book. Now you can take the quiz."); quizB.focus(); return; }
+        if (c + 1 >= chs.length) { p--; theEnd("This is the end of the book."); return; }
         c++; p = 0;
       } else if (p < 0) { if (c === 0) { p = 0; return; } c--; p = chs[c][1].length - 1; }
       show(true);
@@ -273,7 +285,7 @@ function read(id, chapter, pageNo) {
       const step = () => {
         const paras = story.querySelectorAll("p");
         if (n >= paras.length) {  // the next page, or the next chapter
-          if (p + 1 < chs[c][1].length) p++; else if (c + 1 < chs.length) { c++; p = 0; } else { reading = 0; readB.firstChild.textContent = "Read aloud"; tell("The end. Now you can take the quiz."); quizB.focus(); return; }
+          if (p + 1 < chs[c][1].length) p++; else if (c + 1 < chs.length) { c++; p = 0; } else { reading = 0; readB.firstChild.textContent = "Read aloud"; theEnd("The end."); return; }
           show(false); n = 0; scrollTo(0, 0); step(); return;
         }
         paras.forEach((x, k) => x.classList.toggle("now", k === n));
@@ -284,7 +296,7 @@ function read(id, chapter, pageNo) {
     }
     const kids = [where, story, el("div", { className: "row" }, readB, nextB, prevB)];
     if (chs.length > 1) kids.push(button("Chapters", () => chapters(id)));
-    kids.push(quizB);
+    if (quizB) kids.push(quizB);
     const head = page(chs[c][0], () => bookPage(id), kids, "", readB);
     document.title = b.title + " - " + NAME;
     show(false);

@@ -111,6 +111,18 @@ class Progress:
         self.unfinished = data.get("unfinished", {})
         self.bookmarks = data.get("bookmarks", {})   # book id: [chapter, page]
         self.last_book = data.get("last_book")
+        self.quiz_off = data.get("quiz_off", [])     # books with their quiz turned off
+
+    def quiz_on(self, book):
+        return book not in self.quiz_off
+
+    def set_quiz(self, book, on):
+        """Each quiz is optional: a child or a parent can turn it off for a book."""
+        if on:
+            self.quiz_off = [b for b in self.quiz_off if b != book]
+        elif book not in self.quiz_off:
+            self.quiz_off.append(book)
+        self.save()
 
     def record(self, book, score, total, points):
         """Keep the best result, as the reading program at school did."""
@@ -132,7 +144,8 @@ class Progress:
         if self.directory:
             save_json(os.path.join(self.directory, "progress.json"), {
                 "quizzes": self.quizzes, "unfinished": self.unfinished,
-                "bookmarks": self.bookmarks, "last_book": self.last_book})
+                "bookmarks": self.bookmarks, "last_book": self.last_book,
+                "quiz_off": self.quiz_off})
 
 
 # --------------------------------------------------------------------------

@@ -31,7 +31,9 @@ descriptions were written for this app.
 
 ## Quizzes and reading points
 
-Every book has a quiz: 675 quizzes and 1,809 questions. Each question has four answers and
+Every book has a quiz: 675 quizzes and 1,809 questions. Each quiz is optional: on a book's page,
+turn off "Have a quiz for this book" to read it without a quiz. The choice is saved
+for each profile, and you can turn the quiz back on at any time. Each question has four answers and
 one try, as at school. You pass with 60 percent. Each book is worth reading points, more
 for longer books, and you earn them by how many answers you get right. The questions for
 the best-known stories were written by hand; for the other fairy tales and fables they
