@@ -90,6 +90,10 @@ MYTHS = {
             ["The Wayside"]),
 }
 HEROES = ("677", "The Heroes", "Charles Kingsley")
+POEMS = [
+    ("136", "A Child's Garden of Verses", "Robert Louis Stevenson", r"^Contents$", r"^\s{20,}Bed in Summer\s*$"),
+    ("10607", "The Real Mother Goose", "Mother Goose", r"^A LIST OF THE RHYMES$", r"^LITTLE BO-PEEP\s*$"),
+]
 
 
 def norm(s):
@@ -112,14 +116,17 @@ def body(path):
     return text.split("\n")
 
 
-def paragraphs(lines):
+def paragraphs(lines, poem=False):
     out, cur = [], []
     for line in lines + [""]:
         if line.strip():
             cur.append(line.strip())
         elif cur:
-            p = " ".join(cur)
-            p = re.sub(r"\s+", " ", p.replace("_", "")).strip()
+            if poem:  # a verse keeps its lines
+                p = "\n".join(re.sub(r"\s+", " ", c.replace("_", "")) for c in cur).strip()
+            else:
+                p = " ".join(cur)
+                p = re.sub(r"\s+", " ", p.replace("_", "")).strip()
             p = p.replace("--", "—")
             # A big first letter was a picture: "HERE was once" is "There was once".
             p = re.sub(r"^HERE was once", "There was once", p)
@@ -204,11 +211,11 @@ def split_by_regex(lines, pattern, title_next=False):
     return [(j, t) for j, t, _n in found]
 
 
-def chapters_from(lines, found, drop_short=200):
+def chapters_from(lines, found, drop_short=200, poem=False):
     out, n = [], 0
     for k, (j, t) in enumerate(found):
         stop = found[k + 1][0] if k + 1 < len(found) else len(lines)
-        paras = paragraphs(lines[j + 1:stop])
+        paras = paragraphs(lines[j + 1:stop], poem)
         if sum(map(len, paras)) < drop_short:
             continue  # a line of the contents, not a chapter
         n += 1
@@ -227,7 +234,7 @@ def write(book):
     with open(os.path.join(OUT, book["id"] + ".json"), "w", encoding="utf-8") as fh:
         json.dump(book, fh, ensure_ascii=False, separators=(",", ":"))
     words = sum(len(p.split()) for c in book["chapters"] for p in c["p"])
-    book_row = {k: book[k] for k in ("id", "title", "author", "shelf")}
+    book_row = {k: book[k] for k in ("id", "title", "author", "shelf", "poem") if k in book}
     book_row.update(parts=len(book["chapters"]), words=words)
     return book_row
 
@@ -332,6 +339,30 @@ def main(raw):
                               "author": author, "shelf": "myths", "from": book,
                               "chapters": chapters}))
         print("hero", t, len(chapters))
+
+    # Poems: every poem or rhyme is a chapter, and keeps its lines.
+    for gid, title, author, start, stop in POEMS:
+        lines = body(os.path.join(raw, gid + ".txt"))
+        titles, b = toc_titles(lines, start, stop)
+        found = split_by_titles(lines, titles, b - 1)
+        chapters = [c for c in chapters_from(lines, found, 40, True) if c["p"]]
+        for c in chapters:
+            c["t"] = nice(c["t"])
+        catalog.append(write({"id": slug(title), "title": title, "author": author,
+                              "shelf": "poems", "poem": True, "chapters": chapters}))
+        print("%-40s %3d poems" % (title, len(chapters)))
+    # Edward Lear: his songs have titles in capitals, such as "THE JUMBLIES."
+    lines = body(os.path.join(raw, "13650.txt"))
+    first = next(i for i, l in enumerate(lines) if l.strip() == "THE OWL AND THE PUSSY-CAT.")
+    found = [(j, l.strip().rstrip(".")) for j, l in enumerate(lines)
+             if j >= first and re.fullmatch(r"[A-Z][A-Z' ,-]{5,60}\.", l.strip())]
+    chapters = [c for c in chapters_from(lines, found, 300, True)
+                if not re.search(r"(?i)alphabet|botany|illustrat|contents|nonsense (songs|pictures|book)|index", c["t"])]
+    for c in chapters:
+        c["t"] = nice(c["t"])
+    catalog.append(write({"id": "nonsense-songs", "title": "Nonsense Songs and Stories",
+                          "author": "Edward Lear", "shelf": "poems", "poem": True, "chapters": chapters}))
+    print("Edward Lear: %d songs and stories: %s" % (len(chapters), [c["t"] for c in chapters][:40]))
 
     with open(os.path.join(OUT, "catalog.json"), "w", encoding="utf-8") as fh:
         json.dump(catalog, fh, ensure_ascii=False, indent=0)

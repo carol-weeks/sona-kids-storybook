@@ -52,6 +52,10 @@ app.whenReady().then(async () => {
       go("Rapunzel"); go("Start reading"); await until(() => document.querySelector(".story p")); ok(document.body.textContent.includes("Rapunzel"), "rapunzel");
       go("Take the quiz"); go("2. "); ok([...document.querySelectorAll("#main p")].some(p => !p.hidden && /^(Right|Not quite)/.test(p.textContent)), "answer shown");
       go("Back"); go("Back"); go("Back"); go("Dr. Seuss Quizzes"); go("The Lorax"); looks(); ok(document.body.textContent.includes("copyright"), "elsewhere");
+      // Each quiz is optional: turn it off, and the quiz button goes away.
+      box(0).click(); looks(); ok(!find("Take the quiz") && document.activeElement === box(0) && !box(0).checked, "quiz off");
+      ok(me.quizOff.includes("seuss-the-lorax"), "quiz off saved");
+      box(0).click(); ok(find("Take the quiz") && !me.quizOff.length, "quiz on");
       go("Take the quiz"); looks(); go("Back"); go("Back"); go("Back");
       // Every book in the app opens.
       let opened = 0;

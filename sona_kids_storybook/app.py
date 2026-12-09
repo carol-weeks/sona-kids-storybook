@@ -356,8 +356,9 @@ class Window(Gtk.ApplicationWindow):
                   listbox.get_children()[0] if listbox.get_children() and not text else find,
                   found.get_text())
 
-    def book_page(self, book_id, search=""):
+    def book_page(self, book_id, search="", focus_switch=False):
         b = self.lib.books[book_id]
+        quiz_on = self.progress.quiz_on(book_id)
         back = lambda: self.shelf_page(b["shelf"], search)  # noqa: E731
         q = self.progress.quizzes.get(book_id)
         if q:
@@ -389,11 +390,29 @@ class Window(Gtk.ApplicationWindow):
                 widgets.append(make_button("_Chapters", lambda: self.chapters_page(book_id)))
         else:
             widgets += [body_label(b["desc"], True), body_label(ELSEWHERE, True)]
-        widgets.append(body_label(quiz, True))
-        qb = make_button("Take the _quiz", lambda: self.quiz(book_id),
-                         "%d questions" % len(self.lib.quizzes[book_id]))
-        widgets.append(qb)
-        self.page(b["title"], back, widgets, first or qb, quiz)
+        switch = Gtk.CheckButton.new_with_mnemonic("Ha_ve a quiz for this book")
+        switch.set_active(quiz_on)
+        set_a11y(switch, "Have a quiz for this book",
+                 "The quiz is optional. Turn it off to read without a quiz.")
+
+        def toggled(w):
+            self.progress.set_quiz(book_id, w.get_active())
+            self.book_page(book_id, search, True)
+            self.tell("Quiz turned on for this book." if w.get_active()
+                      else "Quiz turned off for this book.")
+        switch.connect("toggled", toggled)
+        qb = None
+        if quiz_on:
+            widgets.append(body_label(quiz, True))
+            qb = make_button("Take the _quiz", lambda: self.quiz(book_id),
+                             "%d questions" % len(self.lib.quizzes[book_id]))
+            widgets.append(qb)
+        else:
+            quiz = "The quiz is turned off for this book."
+            widgets.append(body_label(quiz, True))
+        widgets.append(switch)
+        self.page(b["title"], back, widgets,
+                  switch if focus_switch else (first or qb or switch), quiz)
 
     def chapters_page(self, book_id):
         b = self.lib.books[book_id]
@@ -452,8 +471,11 @@ class Window(Gtk.ApplicationWindow):
             p += step
             if p >= len(chapters[c][1]):
                 if c + 1 >= len(chapters):
-                    self.tell("This is the end of the book. Now you can take the quiz.")
-                    quiz_b.grab_focus()
+                    if quiz_b:
+                        self.tell("This is the end of the book. Now you can take the quiz.")
+                        quiz_b.grab_focus()
+                    else:
+                        self.tell("This is the end of the book.")
                     return
                 c, p = c + 1, 0
             elif p < 0:
@@ -523,8 +545,11 @@ class Window(Gtk.ApplicationWindow):
                     show(False)
                     aloud()  # go on with the next chapter
                 else:
-                    self.tell("The end. Now you can take the quiz.")
-                    quiz_b.grab_focus()
+                    if quiz_b:
+                        self.tell("The end. Now you can take the quiz.")
+                        quiz_b.grab_focus()
+                    else:
+                        self.tell("The end.")
                 return False
             self.speaker.tell_story(pieces, on_piece, 0, done)
 
@@ -532,11 +557,13 @@ class Window(Gtk.ApplicationWindow):
                              "Shortcut: Alt R")
         next_b = make_button("_Next page", lambda: move(1), "Shortcut: Alt N")
         prev_b = make_button("_Previous page", lambda: move(-1), "Shortcut: Alt P")
-        quiz_b = make_button("Take the _quiz", lambda: self.quiz(book_id))
+        quiz_b = (make_button("Take the _quiz", lambda: self.quiz(book_id))
+                  if self.progress.quiz_on(book_id) else None)
         widgets = [where, view, read_b, next_b, prev_b]
         if len(chapters) > 1:
             widgets.append(make_button("_Chapters", lambda: self.chapters_page(book_id)))
-        widgets.append(quiz_b)
+        if quiz_b:
+            widgets.append(quiz_b)
         head = self.page(chapters[ch][0], lambda: self.book_page(book_id), widgets, read_b)
         self.set_title("%s - %s" % (b["title"], NAME))
         show(False)

@@ -32,13 +32,11 @@
 {"id":"seuss-thinks","title":"Oh, the Thinks You Can Think!","author":"Dr. Seuss","shelf":"seuss","points":0.5,"desc":"A rhyming book about using your imagination."},
 {"id":"seuss-many-colored-days","title":"My Many Colored Days","author":"Dr. Seuss","shelf":"seuss","points":0.5,"desc":"Each color matches a different feeling."},
 {"id":"seuss-kings-stilts","title":"The King's Stilts","author":"Dr. Seuss","shelf":"seuss","points":0.5,"desc":"A hard-working king loves to play on his stilts after work."},
-
 {"id":"littlebear-little-bear","title":"Little Bear","author":"Else Holmelund Minarik","shelf":"littlebear","points":0.5,"desc":"Four short stories about Little Bear and his mother."},
 {"id":"littlebear-father-bear-comes-home","title":"Father Bear Comes Home","author":"Else Holmelund Minarik","shelf":"littlebear","points":0.5,"desc":"Little Bear waits for Father Bear to come home from fishing at sea."},
 {"id":"littlebear-little-bears-friend","title":"Little Bear's Friend","author":"Else Holmelund Minarik","shelf":"littlebear","points":0.5,"desc":"Little Bear makes a new friend, a girl who is visiting for the summer."},
 {"id":"littlebear-little-bears-visit","title":"Little Bear's Visit","author":"Else Holmelund Minarik","shelf":"littlebear","points":0.5,"desc":"Little Bear spends a day with his grandparents."},
 {"id":"littlebear-a-kiss-for-little-bear","title":"A Kiss for Little Bear","author":"Else Holmelund Minarik","shelf":"littlebear","points":0.5,"desc":"A thank-you kiss gets passed from animal to animal."},
-
 {"id":"franklin-in-the-dark","title":"Franklin in the Dark","author":"Paulette Bourgeois","shelf":"franklin","points":0.5,"desc":"Franklin the turtle is afraid of a small, dark place."},
 {"id":"franklin-hurry-up","title":"Hurry Up, Franklin","author":"Paulette Bourgeois","shelf":"franklin","points":0.5,"desc":"Franklin is slow, and he is on his way to a party."},
 {"id":"franklin-fibs","title":"Franklin Fibs","author":"Paulette Bourgeois","shelf":"franklin","points":0.5,"desc":"Franklin tells a fib so he will not feel left out."},
@@ -56,7 +54,6 @@
 {"id":"franklin-baby-sister","title":"Franklin's Baby Sister","author":"Paulette Bourgeois","shelf":"franklin","points":0.5,"desc":"Franklin gets ready for a new baby in the family."},
 {"id":"franklin-thunderstorm","title":"Franklin and the Thunderstorm","author":"Paulette Bourgeois","shelf":"franklin","points":0.5,"desc":"A storm comes while Franklin is playing at a friend's house."},
 {"id":"franklin-hospital","title":"Franklin Goes to the Hospital","author":"Paulette Bourgeois","shelf":"franklin","points":0.5,"desc":"Franklin must have an operation and tries to be brave."},
-
 {"id":"pop-charlottes-web","title":"Charlotte's Web","author":"E. B. White","shelf":"popular","points":5,"desc":"A pig and a clever spider become true friends on a farm."},
 {"id":"pop-where-the-wild-things-are","title":"Where the Wild Things Are","author":"Maurice Sendak","shelf":"popular","points":0.5,"desc":"A boy sent to his room sails away to an island of wild creatures."},
 {"id":"pop-very-hungry-caterpillar","title":"The Very Hungry Caterpillar","author":"Eric Carle","shelf":"popular","points":0.5,"desc":"A tiny caterpillar eats and eats all week long."},
@@ -95,5 +92,18 @@
 {"id":"pop-hatchet","title":"Hatchet","author":"Gary Paulsen","shelf":"popular","points":7,"desc":"A boy must survive alone in the Canadian wilderness."},
 {"id":"pop-where-the-red-fern-grows","title":"Where the Red Fern Grows","author":"Wilson Rawls","shelf":"popular","points":10,"desc":"A boy in the Ozark Mountains works hard to buy two hunting dogs."},
 {"id":"pop-because-of-winn-dixie","title":"Because of Winn-Dixie","author":"Kate DiCamillo","shelf":"popular","points":3,"desc":"A girl in a new town finds a stray dog that helps her make friends."},
-{"id":"pop-tale-of-despereaux","title":"The Tale of Despereaux","author":"Kate DiCamillo","shelf":"popular","points":5,"desc":"A small mouse with big ears falls in love with a princess."}
+{"id":"pop-tale-of-despereaux","title":"The Tale of Despereaux","author":"Kate DiCamillo","shelf":"popular","points":5,"desc":"A small mouse with big ears falls in love with a princess."},
+{"id":"silverstein-where-the-sidewalk-ends","title":"Where the Sidewalk Ends","author":"Shel Silverstein","shelf":"silverstein","points":1.0,"desc":"His first big book of funny poems and drawings, from 1974."},
+{"id":"silverstein-a-light-in-the-attic","title":"A Light in the Attic","author":"Shel Silverstein","shelf":"silverstein","points":1.0,"desc":"A second big book of funny poems and drawings, from 1981."},
+{"id":"silverstein-falling-up","title":"Falling Up","author":"Shel Silverstein","shelf":"silverstein","points":1.0,"desc":"A third book of silly poems and drawings, from 1996."},
+{"id":"silverstein-every-thing-on-it","title":"Every Thing On It","author":"Shel Silverstein","shelf":"silverstein","points":1.0,"desc":"Poems and drawings found after he died, printed in 2011."},
+{"id":"silverstein-runny-babbit","title":"Runny Babbit","author":"Shel Silverstein","shelf":"silverstein","points":0.5,"desc":"A rabbit whose words come out with their first sounds swapped."},
+{"id":"silverstein-runny-babbit-returns","title":"Runny Babbit Returns","author":"Shel Silverstein","shelf":"silverstein","points":0.5,"desc":"More mixed-up word fun with the same rabbit, printed in 2017."},
+{"id":"silverstein-dont-bump-the-glump","title":"Don't Bump the Glump!","author":"Shel Silverstein","shelf":"silverstein","points":0.5,"desc":"Rhymes about strange made-up creatures, with color pictures."},
+{"id":"silverstein-the-giving-tree","title":"The Giving Tree","author":"Shel Silverstein","shelf":"silverstein","points":0.5,"desc":"A tree gives everything it has to a boy as he grows old."},
+{"id":"silverstein-the-missing-piece","title":"The Missing Piece","author":"Shel Silverstein","shelf":"silverstein","points":0.5,"desc":"A round shape with a piece missing goes looking for it."},
+{"id":"silverstein-the-missing-piece-meets-the-big-o","title":"The Missing Piece Meets the Big O","author":"Shel Silverstein","shelf":"silverstein","points":0.5,"desc":"A lonely piece waits for someone to carry it, until it meets the Big O."},
+{"id":"silverstein-lafcadio","title":"Lafcadio, the Lion Who Shot Back","author":"Shel Silverstein","shelf":"silverstein","points":1.0,"desc":"A lion learns to shoot, becomes a star, and does not know where he belongs."},
+{"id":"silverstein-a-giraffe-and-a-half","title":"A Giraffe and a Half","author":"Shel Silverstein","shelf":"silverstein","points":0.5,"desc":"A giraffe gets more and more silly things, then loses them one by one."},
+{"id":"silverstein-who-wants-a-cheap-rhinoceros","title":"Who Wants a Cheap Rhinoceros?","author":"Shel Silverstein","shelf":"silverstein","points":0.5,"desc":"All the funny ways a pet rhinoceros could be useful at home."}
 ]

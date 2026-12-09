@@ -490,3 +490,93 @@ What does Winn-Dixie help Opal do? | Make new friends in her new town | Win a ra
 What is special about Despereaux? | He is a very small mouse with big ears | He is a giant rat | He can fly | He is a knight
 Whom does Despereaux love? | Princess Pea | Miggery Sow | Gloria | Charlotte
 What does Despereaux love to read? | Books, which most mice nibble | Maps | Letters | Signs
+
+# silverstein-where-the-sidewalk-ends
+Who drew the pictures in this book? | Shel Silverstein himself | Dr. Seuss | A team of painters | There are no pictures
+In one poem, a girl will not do one chore. Which chore? | Take the garbage out | Make her bed | Feed the dog | Wash the car
+In one poem, a girl named Peggy Ann McKay says she is too sick for school. What does she find out at the end? | It is Saturday | School burned down | Her teacher is sick | It is summer
+In one poem, a boy named Jimmy Jet watches too much of something. What is it? | TV | Fish in a bowl | Clouds | Trains
+In the poem called Smart, a boy keeps trading his money. What happens? | He ends up with less, but thinks he is clever | He becomes rich | He loses it all in a river | He buys a horse
+
+# silverstein-a-light-in-the-attic
+What kind of book is this? | Funny poems with drawings | One long story | A book of facts | A cookbook
+In the poem called Whatif, when do the worries come? | At night, in bed | At school | At lunch | On a boat
+In one poem, a little boy and an old man talk. What do they find out? | They have the same troubles | They are brothers | They both hate rain | They live on the moon
+Which of his books came before this one? | Where the Sidewalk Ends | Falling Up | Every Thing On It | Runny Babbit
+
+# silverstein-falling-up
+What happens in the title poem? | Someone trips and falls up instead of down | A cat falls off a roof | A kite falls into the sea | A tree falls on a house
+What kind of book is this? | Funny poems with drawings | A picture book with no words | A chapter book about a dog | A book of songs with music
+Which of these books came first? | Where the Sidewalk Ends | Falling Up | Every Thing On It | Runny Babbit Returns
+
+# silverstein-every-thing-on-it
+When was this book printed? | After Shel Silverstein died | Before his first book | When he was a boy | It was never printed
+In the title poem, someone orders a hot dog with everything on it. What happens? | They really get everything, which is far too much | They get a plain hot dog | The shop is closed | A dog eats it
+Who chose the poems for this book? | His family, from his old papers | A class of children | Dr. Seuss | A computer
+
+# silverstein-runny-babbit
+What is funny about how Runny Babbit talks? | The first sounds of his words are swapped | He only whispers | He talks backward | He only sings
+What kind of animal is Runny? | A rabbit | A bear | A fish | A bird
+If Runny swapped the first sounds of "big hat", what would he say? | Hig bat | Bat hig | Big hat | Hat big
+
+# silverstein-runny-babbit-returns
+Who comes back in this book? | Runny Babbit, the rabbit with mixed-up words | The Giving Tree | The Big O | Lafcadio
+When was it printed? | Years after Shel Silverstein died | Before Runny Babbit | In the 1960s | It was never printed
+How is it like the first Runny Babbit book? | Words have their first sounds swapped | It has no words | It is a scary story | It is about a train
+
+# silverstein-dont-bump-the-glump
+What is this book about? | Strange, made-up creatures | Real farm animals | Famous people | The planets
+What is special about its pictures? | They are in color | There are none | They are photographs | They are maps
+What is a Glump? | A made-up creature you should not bump | A kind of soup | A real bird | A game
+
+# silverstein-the-giving-tree
+What does the tree give the boy when he is young? | Apples, shade, and a place to play | Money | A dog | A bicycle
+What does the boy do with the tree's trunk? | Makes a boat to sail away | Builds a fire | Makes a table | Leaves it alone
+What is left of the tree at the end? | Only a stump | A tall tree again | A house | A flower
+What does the old man do at the end? | Sits on the stump and rests | Plants a new tree | Climbs the tree | Sails away again
+
+# silverstein-the-missing-piece
+What is the main character? | A round shape with a wedge missing | A puzzle box | A boy | A clock
+What does it do while it rolls along? | Sings and looks at the world | Sleeps | Cries all the time | Counts stars
+What happens when it finds a piece that fits just right? | It rolls so fast it cannot sing, so it lets the piece go | It is happy forever | It breaks | It stops rolling
+How does the book end? | It rolls on, looking again, and singing | It gives up | It finds a home | It falls asleep
+
+# silverstein-the-missing-piece-meets-the-big-o
+Who tells this story? | The missing piece | The Big O | A teacher | A tree
+What does the missing piece want at the start? | Someone to come and carry it | A hat | To fly | To be left alone
+What does the Big O teach it? | It can learn to roll by itself | How to sing | How to swim | How to hide
+How does the piece learn to roll? | Its corners wear down until it is round | It gets wheels | It is pushed down a hill | It grows legs
+
+# silverstein-lafcadio
+What does Lafcadio learn to do? | Shoot a gun | Swim | Bake | Read music
+Where does Lafcadio become a star? | In a circus | In a zoo | On a farm | In a school
+Who tells the story? | Uncle Shelby | Lafcadio's mother | A hunter | A clown
+What is Lafcadio unsure of at the end? | Whether he is a lion or a man | Where his hat is | Whether it is day or night | What his name is
+
+# silverstein-a-giraffe-and-a-half
+How does the story grow? | Each page adds one more silly thing to the giraffe | The giraffe gets smaller | It goes back and forth in time | It changes animals
+What happens in the second half? | The giraffe loses the things one by one | The giraffe flies away | Everything stays the same | The giraffe falls asleep
+How do the lines of this book sound? | They rhyme | They are a list of facts | They are in a different language | They are all questions
+
+# silverstein-who-wants-a-cheap-rhinoceros
+What is this book about? | Funny ways a pet rhinoceros could help at home | How to care for a real rhinoceros | A rhinoceros in the wild | A zoo trip
+What does the title ask the reader? | Who wants to get a rhinoceros for little money | Where the rhinoceros lives | What a rhinoceros eats | How old the rhinoceros is
+What kind of book is it? | A silly picture book with drawings | A science book with photographs | A long chapter book | A book of maps
+
+# a-childs-garden-of-verses
+In Bed in Summer, why does the child not like going to bed? | It is still light outside | It is too cold | There is a storm | The bed is too small
+In My Shadow, what is strange about the shadow? | It grows big and small, not like a real child | It talks | It is red | It never moves
+In The Land of Counterpane, where is the child? | Sick in bed, playing with toys on the covers | At the beach | At school | On a ship
+In Foreign Lands, what does the child climb to look far away? | A cherry tree | A mountain | A ladder | A church tower
+
+# the-real-mother-goose
+What has Little Bo-Peep lost? | Her sheep | Her shoe | Her cat | Her bonnet
+What happened to Humpty Dumpty? | He had a great fall | He ran away | He fell asleep | He got married
+What did Jack and Jill go up the hill to get? | A pail of water | Some apples | Their dog | A kite
+What frightened Miss Muffet away? | A spider | A mouse | A dog | Thunder
+
+# nonsense-songs
+In what did the Owl and the Pussy-cat go to sea? | A pea-green boat | A sieve | A bathtub | A basket
+In what did the Jumblies go to sea? | A sieve | A pea-green boat | A teapot | A shoe
+Who wrote these songs and drew the pictures? | Edward Lear | Robert Louis Stevenson | Mother Goose | Shel Silverstein
+Where did the Owl and the Pussy-cat get a ring? | From a pig's nose | From a king | From the sea | From a bird
